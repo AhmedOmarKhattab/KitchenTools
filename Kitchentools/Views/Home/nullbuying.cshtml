@@ -1,0 +1,393 @@
+﻿@model Kitchentools.Models.users
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>SNASH - سلة المشتريات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F8F3ED;
+            --warm-white: #FEFCF9;
+            --charcoal: #1C1C1C;
+            --espresso: #2C1810;
+            --terracotta: #C4622D;
+            --terracotta-light: #D4784A;
+            --gold: #C9A84C;
+            --gold-light: #E2C06A;
+            --sage: #7A9E7E;
+            --muted: #8A7E74;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--warm-white);
+            color: var(--charcoal);
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            background: rgba(255,252,249,0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(196,98,45,0.15);
+            padding: 14px 0;
+            z-index: 1000;
+        }
+        .navbar-brand-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .brand-logo { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--terracotta); }
+        .brand-name { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--espresso); letter-spacing: 2px; line-height: 1; }
+        .brand-sub { font-size: 0.6rem; color: var(--terracotta); letter-spacing: 3px; text-transform: uppercase; font-weight: 500; }
+        .nav-link { color: var(--charcoal) !important; font-weight: 500; font-size: 0.95rem; padding: 8px 16px !important; transition: color 0.3s; position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: 0; right: 16px; width: 0; height: 2px; background: var(--terracotta); transition: width 0.3s; }
+        .nav-link:hover::after { width: calc(100% - 32px); }
+        .nav-link:hover { color: var(--terracotta) !important; }
+        .btn-nav-cta { background: var(--terracotta); color: white !important; border-radius: 4px; padding: 8px 20px !important; font-weight: 600; }
+        .btn-nav-cta:hover { background: var(--espresso); }
+        .btn-nav-cta::after { display: none; }
+
+        /* ─── BREADCRUMB BAR ─── */
+        .breadcrumb-bar {
+            margin-top: 76px;
+            background: var(--cream);
+            border-bottom: 1px solid rgba(196,98,45,0.1);
+            padding: 14px 0;
+        }
+        .breadcrumb-trail { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; }
+        .breadcrumb-trail a { color: var(--muted); text-decoration: none; transition: color 0.3s; }
+        .breadcrumb-trail a:hover { color: var(--terracotta); }
+        .breadcrumb-trail .sep { color: rgba(44,24,16,0.2); }
+        .breadcrumb-trail .current { color: var(--terracotta); font-weight: 600; }
+
+        /* ─── MAIN CONTENT ─── */
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+        }
+
+        .empty-cart-wrap {
+            text-align: center;
+            max-width: 520px;
+            width: 100%;
+        }
+
+        /* animated cart illustration */
+        .cart-illustration {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 40px;
+        }
+        .cart-circle {
+            width: 180px; height: 180px;
+            border-radius: 50%;
+            background: var(--cream);
+            border: 2px solid rgba(196,98,45,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .cart-circle::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border-radius: 50%;
+            border: 1px dashed rgba(196,98,45,0.2);
+        }
+        .cart-icon {
+            font-size: 4.5rem;
+            color: var(--espresso);
+            opacity: 0.18;
+            animation: floatCart 3s ease-in-out infinite;
+        }
+        @@keyframes floatCart {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* floating sad dot */
+        .cart-illustration .float-dot {
+            position: absolute;
+            width: 14px; height: 14px;
+            border-radius: 50%;
+            background: var(--terracotta);
+            opacity: 0.5;
+            animation: floatDot 2.5s ease-in-out infinite;
+        }
+        .float-dot-1 { top: 10px; right: 20px; animation-delay: 0s; width: 10px; height: 10px; }
+        .float-dot-2 { bottom: 20px; left: 10px; animation-delay: 0.8s; background: var(--gold); width: 8px; height: 8px; }
+        .float-dot-3 { top: 50%; left: -10px; animation-delay: 1.4s; width: 6px; height: 6px; }
+        @@keyframes floatDot {
+            0%,100% { transform: translateY(0) scale(1); opacity: 0.5; }
+            50% { transform: translateY(-8px) scale(1.2); opacity: 0.8; }
+        }
+
+        .empty-eyebrow {
+            display: inline-flex; align-items: center; gap: 7px;
+            color: var(--terracotta); font-size: 0.72rem; font-weight: 700;
+            letter-spacing: 3px; text-transform: uppercase; margin-bottom: 16px;
+        }
+        .empty-eyebrow::before { content: ''; width: 20px; height: 2px; background: var(--terracotta); border-radius: 2px; }
+        .empty-eyebrow::after { content: ''; width: 20px; height: 2px; background: var(--terracotta); border-radius: 2px; }
+
+        .empty-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 700;
+            color: var(--espresso);
+            line-height: 1.2;
+            margin-bottom: 14px;
+        }
+        .empty-title .accent { color: var(--terracotta); }
+
+        .empty-desc {
+            font-size: 1rem;
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* action buttons */
+        .action-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 50px; }
+        .btn-shop {
+            display: inline-flex; align-items: center; gap: 9px;
+            background: var(--espresso); color: white; border: none;
+            padding: 15px 32px; font-size: 1rem; font-weight: 700;
+            font-family: 'Tajawal', sans-serif; border-radius: 10px;
+            text-decoration: none; cursor: pointer; transition: all 0.3s;
+        }
+        .btn-shop:hover {
+            background: var(--terracotta); color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(196,98,45,0.3);
+        }
+        .btn-browse {
+            display: inline-flex; align-items: center; gap: 9px;
+            background: transparent; color: var(--espresso);
+            border: 1.5px solid rgba(44,24,16,0.2);
+            padding: 15px 32px; font-size: 1rem; font-weight: 600;
+            font-family: 'Tajawal', sans-serif; border-radius: 10px;
+            text-decoration: none; cursor: pointer; transition: all 0.3s;
+        }
+        .btn-browse:hover {
+            border-color: var(--terracotta);
+            color: var(--terracotta);
+            background: rgba(196,98,45,0.05);
+        }
+
+        /* suggestion cards */
+        .suggestions-title {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--muted);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .suggestion-chips { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+        .suggestion-chip {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--cream);
+            border: 1px solid rgba(196,98,45,0.15);
+            border-radius: 50px;
+            padding: 9px 18px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--espresso);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .suggestion-chip:hover {
+            background: var(--espresso);
+            color: white;
+            border-color: var(--espresso);
+            transform: translateY(-2px);
+        }
+        .suggestion-chip .chip-icon { font-size: 1rem; }
+
+        /* ─── FOOTER ─── */
+        footer { background: #0f0a07; padding: 50px 0 28px; color: rgba(248,243,237,0.5); }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--cream); }
+        .footer-tagline { font-size: 0.82rem; margin-top: 6px; margin-bottom: 20px; }
+        .footer-social a { display: inline-flex; width: 36px; height: 36px; background: rgba(255,255,255,0.07); border-radius: 8px; align-items: center; justify-content: center; color: rgba(248,243,237,0.6); margin-left: 8px; text-decoration: none; transition: all 0.3s; }
+        .footer-social a:hover { background: var(--terracotta); color: white; }
+        .footer-divider { border-top: 1px solid rgba(255,255,255,0.06); margin: 36px 0 20px; }
+        .footer-copy { font-size: 0.78rem; text-align: center; }
+
+        /* fade in */
+        .fade-up { opacity: 0; transform: translateY(20px); animation: fadeUp 0.7s cubic-bezier(0.165, 0.84, 0.44, 1) forwards; }
+        @@keyframes fadeUp { to { opacity: 1; transform: none; } }
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand-wrap" href="Index?userphone=@Model.user_Phone">
+                <img src="~/img/arosa.jpg" class="brand-logo" alt="SNASH" />
+                <div>
+                    <div class="brand-name">SNASH</div>
+                    <div class="brand-sub">أدوات المطبخ</div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
+                <span class="fas fa-bars" style="color:var(--espresso)"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link active" href="Index?userphone=@Model.user_Phone">الرئيسية</a></li>
+                    @if (Model.user_Phone != 0)
+                    {
+                        <li class="nav-item"><a class="nav-link" href="~/Home/paylist?userphone=@Model.user_Phone">🛒 سلة المشتريات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="~/Home/Index">خروج</a></li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link btn-nav-cta" href="~/Home/login">تسجيل دخول</a></li>
+                        <li class="nav-item" style="margin-right:8px"><a class="nav-link" href="~/Home/signup">انشاء حساب</a></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ BREADCRUMB ══ -->
+    <div class="breadcrumb-bar">
+        <div class="container">
+            <div class="breadcrumb-trail">
+                <a href="Index?userphone=@Model.user_Phone">الرئيسية</a>
+                <span class="sep">›</span>
+                <span class="current">سلة المشتريات</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ MAIN: EMPTY STATE ══ -->
+    <div class="main-content">
+        <div class="empty-cart-wrap">
+
+            <!-- Illustration -->
+            <div class="cart-illustration fade-up">
+                <div class="cart-circle">
+                    <i class="fas fa-shopping-cart cart-icon"></i>
+                </div>
+                <div class="float-dot float-dot-1"></div>
+                <div class="float-dot float-dot-2"></div>
+                <div class="float-dot float-dot-3"></div>
+            </div>
+
+            <!-- Text -->
+            <div class="empty-eyebrow fade-up delay-1">سلة المشتريات</div>
+            <h1 class="empty-title fade-up delay-1">
+                سلتك <span class="accent">فارغة</span><br>حتى الآن!
+            </h1>
+            <p class="empty-desc fade-up delay-2">
+                لم تُضف أي منتجات بعد. تصفح متاجرنا واختر أفضل أدوات المطبخ بأسعار مميزة.
+            </p>
+
+            <!-- Actions -->
+            <div class="action-btns fade-up delay-2">
+                <a href="Index?userphone=@Model.user_Phone" class="btn-shop">
+                    <i class="fas fa-store"></i>
+                    تصفح المتاجر
+                </a>
+                <a href="Index?userphone=@Model.user_Phone" class="btn-browse">
+                    <i class="fas fa-search"></i>
+                    ابحث عن منتج
+                </a>
+            </div>
+
+            <!-- Category suggestions -->
+            <div class="fade-up delay-3">
+                <div class="suggestions-title">تصفح الأقسام الشائعة</div>
+                <div class="suggestion-chips">
+                    <a href="Index?userphone=@Model.user_Phone" class="suggestion-chip">
+                        <span class="chip-icon">🍳</span> أواني الطهي
+                    </a>
+                    <a href="Index?userphone=@Model.user_Phone" class="suggestion-chip">
+                        <span class="chip-icon">🔪</span> سكاكين
+                    </a>
+                    <a href="Index?userphone=@Model.user_Phone" class="suggestion-chip">
+                        <span class="chip-icon">🥄</span> أدوات التقديم
+                    </a>
+                    <a href="Index?userphone=@Model.user_Phone" class="suggestion-chip">
+                        <span class="chip-icon">🫕</span> قدور
+                    </a>
+                    <a href="Index?userphone=@Model.user_Phone" class="suggestion-chip">
+                        <span class="chip-icon">🧁</span> أدوات الحلويات
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-brand">SNASH</div>
+                    <div class="footer-tagline">منصتك الأولى لأدوات المطبخ في مصر</div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">روابط سريعة</h6>
+                    <div style="line-height:2.4">
+                        <a href="Index?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">الرئيسية</a>
+                        @if (Model.user_Phone != 0)
+                        {
+                            <a href="~/Home/paylist?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">سلة المشتريات</a>
+                            <a href="~/Home/Index" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">خروج</a>
+                        }
+                        else
+                        {
+                            <a href="~/Home/login" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">تسجيل دخول</a>
+                            <a href="~/Home/signup" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">انشاء حساب</a>
+                        }
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">تواصل معنا</h6>
+                    <p style="font-size:0.85rem;line-height:2;color:rgba(248,243,237,0.5)">
+                        <i class="fas fa-envelope" style="color:var(--terracotta);margin-left:6px"></i> info@snash.com<br>
+                        <i class="fas fa-phone" style="color:var(--terracotta);margin-left:6px"></i> 01000000000<br>
+                        <i class="fas fa-map-marker-alt" style="color:var(--terracotta);margin-left:6px"></i> مصر
+                    </p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copy">© 2024 SNASH - جميع الحقوق محفوظة | أدوات المطبخ</div>
+        </div>
+    </footer>
+
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

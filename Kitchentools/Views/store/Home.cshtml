@@ -1,0 +1,215 @@
+﻿@model Kitchentools.Models.productsStors
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+    <style>
+        .futitle {
+            padding: 80px 0px;
+            background: url('../../str.jpg') no-repeat center;
+            position: relative;
+        }
+
+            .futitle:before {
+                content: "";
+                background: rgba(0,0,0,0.5);
+                top: 0px;
+                left: 0px;
+                position: absolute;
+                width: 100%;
+                height: 100%;
+            }
+
+            .futitle h1 {
+                position: relative;
+                color: #ffffff;
+            }
+
+                .futitle h1 small {
+                    float: right;
+                    padding: 15px 0px;
+                    font-size: 14px;
+                }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="~/img/arosa.jpg" width="80" height="80" /><br />
+                <h3 style="color:black">SNASH</h3>
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto" dir="rtl">
+                    <li class="nav-item">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Home?storename=@Model.storename"><h4>الرئيسية</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="myaccount?storename=@Model.storename"><h4>بيانات المتجر</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="addproducts?storename=@Model.storename"><h4>بيانات المنتجات</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="userorders?storename=@Model.storename"><h4>طلبات الشراء</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="loginstore"><h4>خروج</h4></a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="futitle">
+        <div class="container">
+            <!-- Page Heading/Breadcrumbs -->
+            <h1 align="center" class="mt-4 mb-3">الشاشة الخاصة بمتجر:@Model.storename</h1>
+
+        </div>
+            </div>        
+    <br />
+    <h4 align="center">  <b>متجر: @Model.storename</b>   </h4>
+
+    <div class="container">
+        <a href="addproducts?storename=@Model.storename" class="btn btn-danger">اضافة منتج</a>
+    </div>
+    <br />
+
+    <!-- Page Content -->
+    <div class="container">
+        <div class="breadcrumb-main">
+
+        </div>
+        <div class="col-xl-12">
+            <input type="text" dir="rtl" placeholder="أدخل اسم المنتج" id="Search" class="form-control" />
+        </div>
+        <div class="faq-main">
+            <div class="" id="accordion" role="tablist" aria-multiselectable="true">
+
+                <div class="card accordion-single">
+
+                    <table class="table">
+                        <tr>
+
+                            <th>
+                                اسم المنتج
+                            </th>
+                            <th>
+                                صورة
+                            </th>
+
+                            <th>
+                                السعر
+                            </th>
+
+
+                            <th>
+                                الكمية
+                            </th>
+                            <th>
+                                التصنيف
+                            </th>
+                            <th></th>
+                        </tr>
+
+                        @foreach (var item in Model.productsviewmodel)
+                        {
+                            <tr class="Search">
+
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.ProductName)
+                                </td>
+                                <td>
+                                    <img src="@Url.Content(item.image)" width="100" height="100" alt="Product Image">
+                                </td>
+
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.ProductPrice)
+                                </td>
+
+
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.quantity)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.cat)
+                                </td>
+
+                                <td>
+                                    <a href="addproducts?id=@item.Id &storename=@Model.storename" class="btn btn-outline-primary"> <h3>تعديل</h3></a> |
+                                    <a href="Deleteproducts?id=@item.Id&storename=@Model.storename" class="btn btn-outline-primary"> <h3>حذف</h3></a>
+                                </td>
+                            </tr>
+                        }
+
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="~/Scripts/jquery-3.3.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            function Contains(text_one, text_two) {
+                if (text_one.indexOf(text_two) != -1)
+                    return true;
+            }
+            $("#Search").keyup(function () {
+                var searchText = $("#Search").val().toLowerCase();
+                $(".Search").each(function () {
+                    if (!Contains($(this).text().toLowerCase(), searchText)) {
+                        $(this).hide();
+                    } else {
+                        $(this).show();
+                    }
+                });
+            });
+
+        });
+    </script>
+    <!-- /.container -->
+    <footer class="footer">
+
+        <div class="container">
+            <div class="footer-logo">
+                <a href="#"><img src="~/img/arosa.jpg" height="100" alt="" /></a>
+            </div>
+            <!--foote_bottom_ul_amrc ends here-->
+
+            <ul class="social_footer_ul">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <!--social_footer_ul ends here-->
+        </div>
+    </footer>
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

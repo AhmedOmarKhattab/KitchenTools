@@ -1,0 +1,606 @@
+﻿@model Kitchentools.Models.productsviewmodel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>SNASH - @Model.ProductName</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F8F3ED;
+            --warm-white: #FEFCF9;
+            --charcoal: #1C1C1C;
+            --espresso: #2C1810;
+            --terracotta: #C4622D;
+            --terracotta-light: #D4784A;
+            --gold: #C9A84C;
+            --gold-light: #E2C06A;
+            --sage: #7A9E7E;
+            --muted: #8A7E74;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--warm-white);
+            color: var(--charcoal);
+            overflow-x: hidden;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            background: rgba(255,252,249,0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(196,98,45,0.15);
+            padding: 14px 0;
+            z-index: 1000;
+        }
+        .navbar-brand-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .brand-logo { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--terracotta); }
+        .brand-name { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--espresso); letter-spacing: 2px; line-height: 1; }
+        .brand-sub { font-size: 0.6rem; color: var(--terracotta); letter-spacing: 3px; text-transform: uppercase; font-weight: 500; }
+        .nav-link { color: var(--charcoal) !important; font-weight: 500; font-size: 0.95rem; padding: 8px 16px !important; transition: color 0.3s; position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: 0; right: 16px; width: 0; height: 2px; background: var(--terracotta); transition: width 0.3s; }
+        .nav-link:hover::after, .nav-link.active::after { width: calc(100% - 32px); }
+        .nav-link:hover { color: var(--terracotta) !important; }
+        .btn-nav-cta { background: var(--terracotta); color: white !important; border-radius: 4px; padding: 8px 20px !important; font-weight: 600; }
+        .btn-nav-cta:hover { background: var(--espresso); }
+        .btn-nav-cta::after { display: none; }
+
+        /* ─── BREADCRUMB BAR ─── */
+        .breadcrumb-bar {
+            margin-top: 76px;
+            background: var(--cream);
+            border-bottom: 1px solid rgba(196,98,45,0.1);
+            padding: 14px 0;
+        }
+        .breadcrumb-trail { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; }
+        .breadcrumb-trail a { color: var(--muted); text-decoration: none; transition: color 0.3s; }
+        .breadcrumb-trail a:hover { color: var(--terracotta); }
+        .breadcrumb-trail .sep { color: rgba(44,24,16,0.2); }
+        .breadcrumb-trail .current { color: var(--terracotta); font-weight: 600; }
+
+        /* ─── PRODUCT SECTION ─── */
+        .product-section { padding: 60px 0 80px; }
+
+        /* ── Image Side ── */
+        .image-col { position: sticky; top: 100px; }
+
+        .main-img-wrap {
+            border-radius: 24px;
+            overflow: hidden;
+            background: var(--cream);
+            position: relative;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(196,98,45,0.1);
+        }
+        .main-img-wrap img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .main-img-wrap:hover img { transform: scale(1.04); }
+        .main-img-wrap .no-img { font-size: 7rem; opacity: 0.2; }
+
+        /* badges on image */
+        .img-badge {
+            position: absolute;
+            top: 16px; right: 16px;
+            display: flex; flex-direction: column; gap: 8px;
+        }
+        .badge-pill {
+            background: rgba(44,24,16,0.75);
+            backdrop-filter: blur(8px);
+            color: var(--cream);
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 5px 13px;
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.1);
+            white-space: nowrap;
+        }
+        .badge-pill.gold { background: rgba(201,168,76,0.85); color: var(--espresso); }
+
+        /* stock indicator on image */
+        .stock-indicator {
+            position: absolute;
+            bottom: 16px; left: 16px;
+            display: flex; align-items: center; gap: 7px;
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(6px);
+            border-radius: 50px;
+            padding: 7px 14px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--espresso);
+            border: 1px solid rgba(196,98,45,0.15);
+        }
+        .stock-dot { width: 8px; height: 8px; border-radius: 50%; background: #22C55E; animation: pulse 2s infinite; }
+        .stock-dot.low { background: #F59E0B; }
+        .stock-dot.out { background: #EF4444; animation: none; }
+        @@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.6;transform:scale(1.2)} }
+
+        /* ── Info Side ── */
+        .info-col { padding-right: 20px; }
+
+        .product-eyebrow {
+            display: inline-flex; align-items: center; gap: 7px;
+            color: var(--terracotta); font-size: 0.72rem; font-weight: 700;
+            letter-spacing: 3px; text-transform: uppercase; margin-bottom: 14px;
+        }
+        .product-eyebrow::before { content: ''; width: 20px; height: 2px; background: var(--terracotta); border-radius: 2px; }
+
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 900;
+            color: var(--espresso);
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .product-rating { display: flex; align-items: center; gap: 6px; margin-bottom: 20px; }
+        .stars { display: flex; gap: 3px; }
+        .stars i { color: var(--gold); font-size: 0.85rem; }
+        .rating-text { font-size: 0.82rem; color: var(--muted); }
+
+        .product-description {
+            font-size: 1rem;
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 28px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid rgba(196,98,45,0.1);
+        }
+
+        /* price */
+        .price-wrap { display: flex; align-items: flex-end; gap: 10px; margin-bottom: 28px; }
+        .price-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--terracotta);
+            line-height: 1;
+        }
+        .price-currency { font-family: 'Tajawal', sans-serif; font-size: 1rem; color: var(--muted); font-weight: 500; margin-bottom: 8px; }
+
+        /* meta chips */
+        .meta-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+        .meta-chip {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: var(--cream);
+            border: 1px solid rgba(196,98,45,0.15);
+            border-radius: 10px;
+            padding: 10px 16px;
+            font-size: 0.85rem;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
+        .meta-chip i { color: var(--terracotta); font-size: 0.85rem; }
+        .meta-chip .chip-label { font-size: 0.72rem; color: var(--muted); display: block; }
+        .meta-chip .chip-val { font-weight: 700; color: var(--espresso); display: block; }
+
+        /* alerts */
+        .alert-success-msg {
+            background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 10px;
+            padding: 12px 16px; margin-bottom: 20px;
+            display: flex; align-items: center; gap: 10px;
+            color: #166534; font-size: 0.9rem;
+        }
+        .alert-error-msg {
+            background: #FEF2F2; border: 1px solid #FECACA; border-radius: 10px;
+            padding: 12px 16px; margin-bottom: 20px;
+            display: flex; align-items: center; gap: 10px;
+            color: #B91C1C; font-size: 0.9rem;
+        }
+
+        /* out of stock */
+        .out-of-stock-box {
+            background: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+        }
+        .out-of-stock-box .oos-icon { font-size: 2.5rem; margin-bottom: 12px; opacity: 0.6; }
+        .out-of-stock-box h3 { font-family: 'Playfair Display', serif; color: #B91C1C; margin-bottom: 8px; }
+        .out-of-stock-box p { font-size: 0.88rem; color: #B91C1C; opacity: 0.75; }
+
+        /* buy form */
+        .buy-form-box {
+            background: var(--cream);
+            border: 1px solid rgba(196,98,45,0.12);
+            border-radius: 20px;
+            padding: 28px;
+        }
+        .buy-form-box h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: var(--espresso);
+            margin-bottom: 18px;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .buy-form-box h4 i { color: var(--terracotta); }
+
+        .qty-label { font-size: 0.82rem; font-weight: 700; color: var(--espresso); margin-bottom: 8px; display: block; }
+
+        .qty-wrap { position: relative; margin-bottom: 16px; }
+        .qty-wrap input {
+            width: 100%;
+            background: white;
+            border: 1.5px solid rgba(196,98,45,0.2);
+            border-radius: 10px;
+            padding: 13px 44px 13px 16px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            color: var(--charcoal);
+            text-align: right;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .qty-wrap input:focus { outline: none; border-color: var(--terracotta); box-shadow: 0 0 0 4px rgba(196,98,45,0.1); }
+        .qty-wrap .qty-icon { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 0.88rem; }
+
+        .qty-hint { font-size: 0.78rem; color: var(--muted); margin-bottom: 18px; }
+        .qty-hint span { color: var(--terracotta); font-weight: 700; }
+
+        .btn-confirm {
+            width: 100%; background: var(--espresso); color: white; border: none;
+            padding: 15px; font-size: 1rem; font-weight: 700; font-family: 'Tajawal', sans-serif;
+            border-radius: 10px; cursor: pointer; transition: all 0.3s;
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+        }
+        .btn-confirm:hover { background: var(--terracotta); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(196,98,45,0.3); }
+
+        /* login prompt */
+        .login-prompt {
+            background: rgba(196,98,45,0.06);
+            border: 1.5px dashed rgba(196,98,45,0.3);
+            border-radius: 16px;
+            padding: 28px;
+            text-align: center;
+        }
+        .login-prompt .lp-icon { font-size: 2rem; margin-bottom: 12px; }
+        .login-prompt h4 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--espresso); margin-bottom: 8px; }
+        .login-prompt p { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; }
+        .btn-login-now {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: var(--terracotta); color: white; border: none;
+            padding: 12px 28px; font-size: 0.95rem; font-weight: 700;
+            font-family: 'Tajawal', sans-serif; border-radius: 8px;
+            text-decoration: none; transition: all 0.3s;
+        }
+        .btn-login-now:hover { background: var(--espresso); color: white; }
+
+        /* ─── TRUST BADGES ─── */
+        .trust-row {
+            display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px;
+        }
+        .trust-item {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 0.8rem; color: var(--muted);
+        }
+        .trust-item i { color: var(--sage); }
+
+        /* ─── FOOTER ─── */
+        footer { background: #0f0a07; padding: 50px 0 28px; color: rgba(248,243,237,0.5); }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--cream); }
+        .footer-tagline { font-size: 0.82rem; margin-top: 6px; margin-bottom: 20px; }
+        .footer-social a { display: inline-flex; width: 36px; height: 36px; background: rgba(255,255,255,0.07); border-radius: 8px; align-items: center; justify-content: center; color: rgba(248,243,237,0.6); margin-left: 8px; text-decoration: none; transition: all 0.3s; }
+        .footer-social a:hover { background: var(--terracotta); color: white; }
+        .footer-divider { border-top: 1px solid rgba(255,255,255,0.06); margin: 36px 0 20px; }
+        .footer-copy { font-size: 0.78rem; text-align: center; }
+
+        /* ─── ANIMATIONS ─── */
+        .fade-up { opacity: 0; transform: translateY(20px); transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1); }
+        .fade-up.visible { opacity: 1; transform: none; }
+
+        @@media (max-width: 768px) {
+            .image-col { position: static; margin-bottom: 36px; }
+            .info-col { padding-right: 0; }
+            .product-title { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand-wrap" href="Index?userphone=@Model.user_Phone">
+                <img src="~/img/arosa.jpg" class="brand-logo" alt="SNASH" />
+                <div>
+                    <div class="brand-name">SNASH</div>
+                    <div class="brand-sub">أدوات المطبخ</div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
+                <span class="fas fa-bars" style="color:var(--espresso)"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link active" href="Index?userphone=@Model.user_Phone">الرئيسية</a></li>
+                    @if (Model.user_Phone != 0)
+                    {
+                        <li class="nav-item"><a class="nav-link" href="~/Home/paylist?userphone=@Model.user_Phone">🛒 سلة المشتريات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="~/Home/Index">خروج</a></li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link btn-nav-cta" href="~/Home/login">تسجيل دخول</a></li>
+                        <li class="nav-item" style="margin-right:8px"><a class="nav-link" href="~/Home/signup">انشاء حساب</a></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ BREADCRUMB ══ -->
+    <div class="breadcrumb-bar">
+        <div class="container">
+            <div class="breadcrumb-trail">
+                <a href="Index?userphone=@Model.user_Phone">الرئيسية</a>
+                <span class="sep">›</span>
+                <a href="~/Home/productStore?storename=@Model.storename&userphone=@Model.user_Phone">@Model.storename</a>
+                <span class="sep">›</span>
+                <a href="~/Home/products?storename=@Model.storename&userphone=@Model.user_Phone&dept=@Model.cat">@Model.cat</a>
+                <span class="sep">›</span>
+                <span class="current">@Model.ProductName</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ PRODUCT ══ -->
+    <section class="product-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- ── Image Column ── -->
+                <div class="col-lg-6 mb-5 mb-lg-0 image-col fade-up">
+                    <div class="main-img-wrap">
+                        @if (!string.IsNullOrEmpty(Model.image))
+                        {
+                            <img src="@Url.Content(Model.image)" alt="@Model.ProductName"
+                                 onerror="this.style.display='none';document.getElementById('fallbackEmoji').style.display='flex'" />
+                            <div id="fallbackEmoji" class="no-img" style="display:none;position:absolute;inset:0;align-items:center;justify-content:center">🍳</div>
+                        }
+                        else
+                        {
+                            <div class="no-img">🍳</div>
+                        }
+
+                        <!-- badges -->
+                        <div class="img-badge">
+                            @if (!string.IsNullOrEmpty(Model.cat))
+                            {
+                                <div class="badge-pill">@Model.cat</div>
+                            }
+                            <div class="badge-pill gold">@Model.storename</div>
+                        </div>
+
+                        <!-- stock bubble -->
+                        @if (Model.quantity > 5)
+                        {
+                            <div class="stock-indicator">
+                                <div class="stock-dot"></div>
+                                متوفر في المخزن
+                            </div>
+                        }
+                        else if (Model.quantity > 0)
+                        {
+                            <div class="stock-indicator">
+                                <div class="stock-dot low"></div>
+                                كميات محدودة
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="stock-indicator">
+                                <div class="stock-dot out"></div>
+                                غير متوفر
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- ── Info Column ── -->
+                <div class="col-lg-6 info-col fade-up" style="transition-delay:0.1s">
+
+                    <div class="product-eyebrow">تفاصيل المنتج</div>
+                    <h1 class="product-title">@Model.ProductName</h1>
+
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-text">(4.0 / 5) · منتج موثوق</span>
+                    </div>
+
+                    @if (!string.IsNullOrEmpty(Model.des))
+                    {
+                        <p class="product-description">@Model.des</p>
+                    }
+
+                    <!-- Price -->
+                    <div class="price-wrap">
+                        <div class="price-main">@Model.ProductPrice</div>
+                        <div class="price-currency">جنيه مصري</div>
+                    </div>
+
+                    <!-- Meta chips -->
+                    <div class="meta-chips">
+                        <div class="meta-chip">
+                            <i class="fas fa-layer-group"></i>
+                            <div>
+                                <span class="chip-label">القسم</span>
+                                <span class="chip-val">@Model.cat</span>
+                            </div>
+                        </div>
+                        <div class="meta-chip">
+                            <i class="fas fa-store"></i>
+                            <div>
+                                <span class="chip-label">المتجر</span>
+                                <span class="chip-val">@Model.storename</span>
+                            </div>
+                        </div>
+                        <div class="meta-chip">
+                            <i class="fas fa-boxes"></i>
+                            <div>
+                                <span class="chip-label">المخزون</span>
+                                <span class="chip-val">@Model.quantity قطعة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Alerts -->
+                    @if (ViewBag.error != null)
+                    {
+                        <div class="alert-error-msg">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <span>@ViewBag.error</span>
+                        </div>
+                    }
+                    @if (Model.mess != null)
+                    {
+                        <div class="alert-success-msg">
+                            <i class="fas fa-check-circle"></i>
+                            <span>@Model.mess</span>
+                        </div>
+                    }
+
+                    <!-- Buy area -->
+                    @if (Model.quantity > 0)
+                    {
+                        if (Model.user_Phone != 0)
+                        {
+                            <div class="buy-form-box">
+                                <h4><i class="fas fa-shopping-cart"></i> اتمام الشراء</h4>
+                                @using (Html.BeginForm("buyproduct", "Home", FormMethod.Post, new { enctype = "multipart/form-data" }))
+                                {
+                                    @Html.HiddenFor(x => x.Id)
+                                    @Html.HiddenFor(x => x.storename)
+                                    @Html.HiddenFor(x => x.user_Phone)
+                                    @Html.HiddenFor(x => x.ProductPrice)
+                                    @Html.HiddenFor(x => x.ProductName)
+
+                                    <label class="qty-label">الكمية المطلوبة</label>
+                                    <div class="qty-wrap">
+                                        <i class="fas fa-sort-numeric-up qty-icon"></i>
+                                        <input type="number" name="patientquantity" required min="1" max="@Model.quantity"
+                                               placeholder="مثال: 2" dir="rtl" />
+                                    </div>
+                                    <div class="qty-hint">الحد الأقصى المتاح: <span>@Model.quantity قطعة</span></div>
+
+                                    <button type="submit" class="btn-confirm">
+                                        <i class="fas fa-check-circle"></i>
+                                        تأكيد الشراء
+                                    </button>
+                                }
+                            </div>
+
+                            <div class="trust-row">
+                                <div class="trust-item"><i class="fas fa-shield-alt"></i> دفع آمن ومضمون</div>
+                                <div class="trust-item"><i class="fas fa-undo"></i> إمكانية الإرجاع</div>
+                                <div class="trust-item"><i class="fas fa-truck"></i> توصيل سريع</div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="login-prompt">
+                                <div class="lp-icon">🔐</div>
+                                <h4>سجّل دخولك للشراء</h4>
+                                <p>تحتاج إلى حساب لإتمام عملية الشراء. إنشاء حساب مجاني تماماً!</p>
+                                <a href="~/Home/login" class="btn-login-now">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                    تسجيل الدخول
+                                </a>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="out-of-stock-box">
+                            <div class="oos-icon">📦</div>
+                            <h3>الكمية غير متاحة</h3>
+                            <p>هذا المنتج نفد من المخزن مؤقتاً. تابعنا للتحديثات القادمة.</p>
+                        </div>
+                    }
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-brand">SNASH</div>
+                    <div class="footer-tagline">منصتك الأولى لأدوات المطبخ في مصر</div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">روابط سريعة</h6>
+                    <div style="line-height:2.4">
+                        <a href="Index?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">الرئيسية</a>
+                        <a href="~/Home/productStore?storename=@Model.storename&userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">أقسام المتجر</a>
+                        @if (Model.user_Phone != 0)
+                        {
+                            <a href="~/Home/paylist?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">سلة المشتريات</a>
+                        }
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">المنتج الحالي</h6>
+                    <p style="font-size:0.85rem;line-height:2;color:rgba(248,243,237,0.5)">
+                        <i class="fas fa-tag" style="color:var(--terracotta);margin-left:6px"></i>@Model.ProductName<br>
+                        <i class="fas fa-store" style="color:var(--terracotta);margin-left:6px"></i>@Model.storename
+                    </p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copy">© 2024 SNASH - جميع الحقوق محفوظة | أدوات المطبخ</div>
+        </div>
+    </footer>
+
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Quantity max guard
+        const qtyInput = document.querySelector('input[name="patientquantity"]');
+        if (qtyInput) {
+            qtyInput.addEventListener('input', function () {
+                const max = parseInt(this.max);
+                if (parseInt(this.value) > max) this.value = max;
+                if (parseInt(this.value) < 1) this.value = 1;
+            });
+        }
+    </script>
+</body>
+</html>

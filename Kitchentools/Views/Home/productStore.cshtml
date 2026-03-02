@@ -1,0 +1,756 @@
+﻿@model Kitchentools.Models.userstorModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>SNASH - @Model.storename</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F8F3ED;
+            --warm-white: #FEFCF9;
+            --charcoal: #1C1C1C;
+            --espresso: #2C1810;
+            --terracotta: #C4622D;
+            --terracotta-light: #D4784A;
+            --gold: #C9A84C;
+            --gold-light: #E2C06A;
+            --sage: #7A9E7E;
+            --muted: #8A7E74;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--warm-white);
+            color: var(--charcoal);
+            overflow-x: hidden;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            background: rgba(255,252,249,0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(196,98,45,0.15);
+            padding: 14px 0;
+            z-index: 1000;
+        }
+        .navbar-brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        .brand-logo {
+            width: 48px; height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--terracotta);
+        }
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--espresso);
+            letter-spacing: 2px;
+            line-height: 1;
+        }
+        .brand-sub {
+            font-size: 0.6rem;
+            color: var(--terracotta);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        .nav-link {
+            color: var(--charcoal) !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 8px 16px !important;
+            transition: color 0.3s;
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0; right: 16px;
+            width: 0; height: 2px;
+            background: var(--terracotta);
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after, .nav-link.active::after { width: calc(100% - 32px); }
+        .nav-link:hover { color: var(--terracotta) !important; }
+        .btn-nav-cta {
+            background: var(--terracotta);
+            color: white !important;
+            border-radius: 4px;
+            padding: 8px 20px !important;
+            font-weight: 600;
+        }
+        .btn-nav-cta:hover { background: var(--espresso); }
+        .btn-nav-cta::after { display: none; }
+
+        /* ─── STORE HERO ─── */
+        .store-hero {
+            margin-top: 76px;
+            background: var(--espresso);
+            position: relative;
+            overflow: hidden;
+            padding: 70px 0 60px;
+        }
+        .store-hero-bg {
+            position: absolute; inset: 0;
+            background:
+                radial-gradient(ellipse 70% 80% at 15% 50%, rgba(196,98,45,0.3) 0%, transparent 60%),
+                radial-gradient(ellipse 50% 60% at 85% 30%, rgba(201,168,76,0.12) 0%, transparent 50%);
+        }
+        .store-hero-grid {
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .store-hero-content { position: relative; z-index: 2; }
+
+        .breadcrumb-trail {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 20px;
+            font-size: 0.82rem;
+        }
+        .breadcrumb-trail a {
+            color: rgba(248,243,237,0.5);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .breadcrumb-trail a:hover { color: var(--terracotta-light); }
+        .breadcrumb-trail .sep { color: rgba(248,243,237,0.25); }
+        .breadcrumb-trail .current { color: var(--terracotta-light); font-weight: 600; }
+
+        .store-hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(196,98,45,0.2);
+            border: 1px solid rgba(196,98,45,0.35);
+            border-radius: 50px;
+            padding: 5px 14px;
+            margin-bottom: 16px;
+        }
+        .store-hero-tag span {
+            color: var(--terracotta-light);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .store-hero-tag .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+        @@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+
+        .store-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            color: var(--cream);
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+        .store-title .accent { color: var(--terracotta-light); }
+
+        .store-welcome {
+            font-size: 1rem;
+            color: rgba(248,243,237,0.55);
+            margin-bottom: 32px;
+            font-weight: 300;
+        }
+        .store-welcome strong { color: var(--gold-light); font-weight: 600; }
+
+        /* store info chips */
+        .store-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 0;
+        }
+        .chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255,255,255,0.07);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            color: rgba(248,243,237,0.75);
+            transition: all 0.3s;
+        }
+        .chip:hover {
+            background: rgba(196,98,45,0.2);
+            border-color: rgba(196,98,45,0.4);
+            color: var(--cream);
+        }
+        .chip i { color: var(--terracotta-light); font-size: 0.85rem; }
+
+        /* hero right visual */
+        .store-hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .store-badge-big {
+            width: 200px; height: 200px;
+            border-radius: 50%;
+            background: rgba(196,98,45,0.15);
+            border: 2px solid rgba(196,98,45,0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+        }
+        .store-badge-big::after {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border-radius: 50%;
+            border: 1px dashed rgba(201,168,76,0.2);
+        }
+        .store-badge-big .store-emoji { font-size: 4rem; }
+        .store-badge-big .store-badge-label {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .error-msg {
+            background: rgba(196,98,45,0.15);
+            border: 1px solid rgba(196,98,45,0.3);
+            border-radius: 8px;
+            padding: 12px 20px;
+            color: var(--terracotta-light);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        /* ─── DEPARTMENTS ─── */
+        .departments-section {
+            padding: 80px 0;
+            background: var(--cream);
+        }
+        .section-header { margin-bottom: 50px; }
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--terracotta);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+        .section-tag::before {
+            content: '';
+            width: 24px; height: 2px;
+            background: var(--terracotta);
+            border-radius: 2px;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 700;
+            color: var(--espresso);
+            line-height: 1.2;
+        }
+        .section-body { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-top: 10px; }
+
+        /* dept counter */
+        .dept-count {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(196,98,45,0.1);
+            border: 1px solid rgba(196,98,45,0.2);
+            border-radius: 50px;
+            padding: 4px 14px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--terracotta);
+            margin-top: 12px;
+        }
+
+        /* dept card */
+        .dept-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(196,98,45,0.08);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .dept-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 28px 64px rgba(44,24,16,0.14);
+            border-color: rgba(196,98,45,0.25);
+        }
+        .dept-card-visual {
+            height: 160px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        /* Cycle through gradient themes */
+        .dept-card:nth-child(3n+1) .dept-card-visual { background: linear-gradient(135deg, #2C1810, #C4622D); }
+        .dept-card:nth-child(3n+2) .dept-card-visual { background: linear-gradient(135deg, #1c3a1e, #7a9e7e); }
+        .dept-card:nth-child(3n+3) .dept-card-visual { background: linear-gradient(135deg, #2a2210, #c9a84c); }
+
+        .dept-card-visual .dept-emoji {
+            font-size: 4.5rem;
+            opacity: 0.22;
+            transition: all 0.4s;
+        }
+        .dept-card:hover .dept-card-visual .dept-emoji {
+            opacity: 0.4;
+            transform: scale(1.15) rotate(-5deg);
+        }
+        .dept-card-visual .dept-num {
+            position: absolute;
+            top: 12px; left: 14px;
+            background: rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.7);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 50px;
+            font-family: 'Playfair Display', serif;
+        }
+        .dept-card-visual .dept-icon-big {
+            position: absolute;
+            bottom: 12px; right: 14px;
+            width: 40px; height: 40px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(4px);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .dept-card-body {
+            padding: 22px 24px 16px;
+            flex: 1;
+        }
+        .dept-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--espresso);
+            margin-bottom: 8px;
+        }
+        .dept-desc {
+            font-size: 0.83rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .dept-card-footer {
+            padding: 0 24px 24px;
+        }
+        .btn-dept {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            background: var(--espresso);
+            color: white;
+            border: none;
+            padding: 13px 20px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-dept:hover {
+            background: var(--terracotta);
+            color: white;
+            transform: none;
+        }
+        .btn-dept .arrow {
+            width: 28px; height: 28px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            transition: transform 0.3s;
+        }
+        .btn-dept:hover .arrow { transform: translateX(-4px); }
+
+        /* empty state */
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+            width: 100%;
+        }
+        .empty-state .empty-icon { font-size: 4rem; opacity: 0.3; margin-bottom: 20px; }
+        .empty-state h3 { font-family: 'Playfair Display', serif; color: var(--espresso); margin-bottom: 10px; }
+        .empty-state p { color: var(--muted); font-size: 0.95rem; }
+
+        /* ─── CTA STRIP ─── */
+        .cta-strip {
+            background: var(--espresso);
+            padding: 50px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-strip::before {
+            content: '';
+            position: absolute; inset: 0;
+            background: radial-gradient(ellipse 60% 80% at 90% 50%, rgba(196,98,45,0.2) 0%, transparent 60%);
+        }
+        .cta-strip-content { position: relative; z-index: 1; }
+        .cta-strip h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--cream);
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+        .cta-strip p { color: rgba(248,243,237,0.55); font-size: 0.95rem; }
+        .btn-cart {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--terracotta);
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .btn-cart:hover {
+            background: var(--gold);
+            color: var(--espresso);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(196,98,45,0.35);
+        }
+
+        /* ─── FOOTER ─── */
+        footer {
+            background: #0f0a07;
+            padding: 50px 0 28px;
+            color: rgba(248,243,237,0.5);
+        }
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--cream);
+        }
+        .footer-tagline { font-size: 0.82rem; margin-top: 6px; margin-bottom: 20px; }
+        .footer-social a {
+            display: inline-flex;
+            width: 36px; height: 36px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 8px;
+            align-items: center; justify-content: center;
+            color: rgba(248,243,237,0.6);
+            margin-left: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .footer-social a:hover { background: var(--terracotta); color: white; }
+        .footer-divider { border-top: 1px solid rgba(255,255,255,0.06); margin: 36px 0 20px; }
+        .footer-copy { font-size: 0.78rem; text-align: center; }
+
+        /* ─── ANIMATIONS ─── */
+        .fade-up { opacity: 0; transform: translateY(24px); transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1); }
+        .fade-up.visible { opacity: 1; transform: none; }
+
+        @@media (max-width: 768px) {
+            .store-hero { padding: 50px 0 40px; }
+            .store-chips { gap: 8px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand-wrap" href="Index?userphone=@Model.user_Phone">
+                <img src="~/img/arosa.jpg" class="brand-logo" alt="SNASH" />
+                <div>
+                    <div class="brand-name">SNASH</div>
+                    <div class="brand-sub">أدوات المطبخ</div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
+                <span class="fas fa-bars" style="color:var(--espresso)"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link active" href="Index?userphone=@Model.user_Phone">الرئيسية</a></li>
+                    @if (Model.user_Phone != null)
+                    {
+                        <li class="nav-item"><a class="nav-link" href="~/Home/paylist?userphone=@Model.user_Phone">🛒 سلة المشتريات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="~/Home/Index">خروج</a></li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link btn-nav-cta" href="~/Home/login">تسجيل دخول</a></li>
+                        <li class="nav-item" style="margin-right:8px"><a class="nav-link" href="~/Home/signup">انشاء حساب</a></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ STORE HERO ══ -->
+    <div class="store-hero">
+        <div class="store-hero-bg"></div>
+        <div class="store-hero-grid"></div>
+        <div class="container store-hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <!-- Breadcrumb -->
+                    <div class="breadcrumb-trail">
+                        <a href="Index?userphone=@Model.user_Phone">الرئيسية</a>
+                        <span class="sep">›</span>
+                        <a href="Index?userphone=@Model.user_Phone">المتاجر</a>
+                        <span class="sep">›</span>
+                        <span class="current">@Model.storename</span>
+                    </div>
+
+                    <div class="store-hero-tag">
+                        <div class="dot"></div>
+                        <span>متجر موثوق</span>
+                    </div>
+
+                    <h1 class="store-title">
+                        متجر<br>
+                        <span class="accent">@Model.storename</span>
+                    </h1>
+
+                    @if (Model.user_name != null)
+                    {
+                        <p class="store-welcome">أهلاً <strong>@Model.user_name</strong>، تصفح الأقسام واختر ما يناسبك</p>
+                    }
+                    else
+                    {
+                        <p class="store-welcome">تصفح أقسام المتجر واختر ما يناسبك</p>
+                    }
+
+                    @if (ViewBag.error != null)
+                    {
+                        <div class="error-msg"><i class="fas fa-info-circle" style="margin-left:8px"></i>@ViewBag.error</div>
+                    }
+
+                    <div class="store-chips">
+                        @if (Model.government != null)
+                        {
+                            <div class="chip"><i class="fas fa-city"></i> المحافظة: @Model.government</div>
+                        }
+                        @if (Model.city != null)
+                        {
+                            <div class="chip"><i class="fas fa-map-pin"></i> المدينة: @Model.city</div>
+                        }
+                        @if (Model.storeAdress != null)
+                        {
+                            <div class="chip"><i class="fas fa-map-marker-alt"></i> @Model.storeAdress</div>
+                        }
+                        @if (Model.storePhone != null)
+                        {
+                            <div class="chip"><i class="fas fa-phone"></i> @Model.storePhone</div>
+                        }
+                    </div>
+                </div>
+
+                <div class="col-lg-5 d-none d-lg-flex justify-content-center">
+                    <div class="store-badge-big">
+                        <span class="store-emoji">🍳</span>
+                        <span class="store-badge-label">Store</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ DEPARTMENTS ══ -->
+    <section class="departments-section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <div class="section-tag" style="justify-content:center">الأقسام</div>
+                <h2 class="section-title">اختر القسم المناسب</h2>
+                <p class="section-body mx-auto" style="text-align:center;max-width:460px">
+                    تصفح جميع أقسام المتجر واضغط على أي قسم لعرض المنتجات المتاحة
+                </p>
+                @if (Model.departmentLists != null && Model.departmentLists.Count > 0)
+                {
+                    <div class="dept-count"><i class="fas fa-layer-group"></i> @Model.departmentLists.Count أقسام متاحة</div>
+                }
+            </div>
+
+            <div class="row g-4">
+                @if (Model.departmentLists != null && Model.departmentLists.Count > 0)
+                {
+                    int i = 1;
+                    string[] emojis = { "🍳", "🔪", "🥄", "🫕", "🥘", "🧁", "🍽️", "🥗", "🫖", "🧊", "🫙", "🍜" };
+                    foreach (var item in Model.departmentLists)
+                    {
+                        <div class="col-md-6 col-lg-4 fade-up" style="transition-delay:@(((i-1) % 3) * 0.1)s">
+                            <div class="dept-card">
+                                <div class="dept-card-visual">
+                                    <span class="dept-emoji">@emojis[(i - 1) % emojis.Length]</span>
+                                    <span class="dept-num">0@i</span>
+                                    <div class="dept-icon-big">🛍️</div>
+                                </div>
+                                <div class="dept-card-body">
+                                    <div class="dept-name">@item.department</div>
+                                    <div class="dept-desc">تصفح منتجات قسم @item.department واحصل على أفضل الأدوات بأسعار مميزة.</div>
+                                </div>
+                                <div class="dept-card-footer">
+                                    <a href="products?storename=@Model.storename&userphone=@Model.user_Phone&dept=@item.department" class="btn-dept">
+                                        <span>تصفح المنتجات</span>
+                                        <span class="arrow"><i class="fas fa-arrow-left"></i></span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        i++;
+                    }
+                }
+                else
+                {
+                    <div class="empty-state fade-up">
+                        <div class="empty-icon">📦</div>
+                        <h3>لا توجد أقسام حالياً</h3>
+                        <p>هذا المتجر لم يضف أقساماً بعد، تابعنا قريباً!</p>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA STRIP ══ -->
+    @if (Model.user_Phone != null)
+    {
+        <div class="cta-strip">
+            <div class="container cta-strip-content">
+                <div class="row align-items-center">
+                    <div class="col-md-7 mb-3 mb-md-0">
+                        <h3>سلة مشترياتك في انتظارك 🛒</h3>
+                        <p>راجع ما أضفته واكمل طلبك بكل سهولة</p>
+                    </div>
+                    <div class="col-md-5 text-md-left">
+                        <a href="~/Home/paylist?userphone=@Model.user_Phone" class="btn-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            عرض السلة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="cta-strip">
+            <div class="container cta-strip-content">
+                <div class="row align-items-center">
+                    <div class="col-md-7 mb-3 mb-md-0">
+                        <h3>سجّل دخولك للبدء في التسوق ✨</h3>
+                        <p>أنشئ حساباً مجانياً واستمتع بتجربة تسوق مريحة</p>
+                    </div>
+                    <div class="col-md-5 text-md-left">
+                        <a href="~/Home/login" class="btn-cart">
+                            <i class="fas fa-sign-in-alt"></i>
+                            تسجيل الدخول
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-brand">SNASH</div>
+                    <div class="footer-tagline">منصتك الأولى لأدوات المطبخ في مصر</div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">روابط سريعة</h6>
+                    <div style="line-height:2.4">
+                        <a href="Index?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">الرئيسية</a>
+                        @if (Model.user_Phone != null)
+                        {
+                            <a href="~/Home/paylist?userphone=@Model.user_Phone" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">سلة المشتريات</a>
+                        }
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">معلومات المتجر</h6>
+                    <p style="font-size:0.85rem;line-height:2">
+                        @if (Model.storePhone != null)
+                        {
+                            <span><i class="fas fa-phone" style="color:var(--terracotta);margin-left:6px"></i>@Model.storePhone<br></span>
+                        }
+                        @if (Model.government != null)
+                        {
+                            <span><i class="fas fa-map-marker-alt" style="color:var(--terracotta);margin-left:6px"></i>@Model.government@(Model.city != null ? " - " + Model.city : "")</span>
+                        }
+                    </p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copy">© 2024 SNASH - جميع الحقوق محفوظة | أدوات المطبخ</div>
+        </div>
+    </footer>
+
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll reveal animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

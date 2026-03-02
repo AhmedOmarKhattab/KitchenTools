@@ -1,0 +1,146 @@
+﻿@model Kitchentools.Models.stors
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="~/img/arosa.jpg" width="80" height="80" /><br />
+                <h3 style="color:black">SNASH</h3>
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto" dir="rtl">
+                    <li class="nav-item">
+                        <a class="nav-link" href="~/admin/Index"><h4>الرئيسية</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="~/admin/storedata"><h4>بيانات المتاجر</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="adddepartment"><h4>اضافة صنف</h4></a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br />
+    <br /><br />
+    <div class="container">
+        <div class="breadcrumb-main">
+            <ol class="breadcrumb">
+                <img src="~/img/adminkkkkk.PNG" height="200" width="1500" />
+            </ol>
+        </div>
+
+        <div class="row" dir="rtl">
+            <div class="col-lg-12 mb-4 contact-left" dir="rtl">
+                <h3 align="right">
+                    <b>أضف بيانات المتاجر</b>
+                </h3>
+                @using (Html.BeginForm("store", "admin", FormMethod.Post, new { name = "sg", enctype = "multipart/form-data" }))
+                {
+                    @Html.HiddenFor(x => x.Id)
+                    <form name="sentMessage" id="contactForm" novalidate>
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">أسم المتجر:</h4>
+                                @Html.TextBoxFor(x => x.storeName, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">المدينة التابع لها:</h4>
+                                @Html.TextBoxFor(x => x.city, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">المحافظة:</h4>
+                                <select name="government" class="form-control">
+                                    <option value="القاهرة">القاهرة</option>
+                                    <option value="الاسكندرية">الاسكندرية</option>
+                                    <option value="الفيوم">الفيوم</option>
+                                    <option value="بنى سويف">بنى سويف</option>
+                                    <option value="المنيا">المنيا</option>
+                                    <option value="البحيرة">البحيرة</option>
+
+                                </select>
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">العنوان:</h4>
+                                @Html.TextBoxFor(x => x.storeAdress, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+
+                            <div class="controls">
+                                <h4 align="right">رقم الهاتف:</h4>
+                                @Html.TextBoxFor(x => x.storePhone, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">اسم المدير:</h4>
+                                @Html.TextBoxFor(x => x.ModerName, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                        </div>
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">كلمة المرور:</h4>
+                                @Html.TextBoxFor(x => x.password, new { @class = "form-control" })
+                            </div>
+                        </div>
+
+                        <div id="success"></div>
+                        <!-- For success/fail messages -->
+                        <button type="submit" class="btn btn-primary" id="sendMessageButton">سجل البيانات</button>
+                    </form>
+                }
+            </div>
+        </div>
+        <!-- /.row -->
+    </div>
+    <footer class="footer">
+
+        <div class="container">
+            <div class="footer-logo">
+                <a href="#"><img src="images/footer-logo.png" alt="" /></a>
+            </div>
+            <!--foote_bottom_ul_amrc ends here-->
+           
+            <ul class="social_footer_ul">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <!--social_footer_ul ends here-->
+        </div>
+    </footer>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

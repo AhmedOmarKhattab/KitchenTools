@@ -1,0 +1,880 @@
+﻿@model Kitchentools.Models.userstorModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>SNASH - متجر أدوات المطبخ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F8F3ED;
+            --warm-white: #FEFCF9;
+            --charcoal: #1C1C1C;
+            --espresso: #2C1810;
+            --terracotta: #C4622D;
+            --terracotta-light: #D4784A;
+            --gold: #C9A84C;
+            --gold-light: #E2C06A;
+            --sage: #7A9E7E;
+            --muted: #8A7E74;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--warm-white);
+            color: var(--charcoal);
+            overflow-x: hidden;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            background: rgba(255,252,249,0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(196,98,45,0.15);
+            padding: 14px 0;
+            z-index: 1000;
+        }
+        .navbar-brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        .brand-logo {
+            width: 48px; height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--terracotta);
+        }
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--espresso);
+            letter-spacing: 2px;
+            line-height: 1;
+        }
+        .brand-sub {
+            font-size: 0.6rem;
+            color: var(--terracotta);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        .nav-link {
+            color: var(--charcoal) !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 8px 16px !important;
+            transition: color 0.3s;
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0; right: 16px;
+            width: 0; height: 2px;
+            background: var(--terracotta);
+            transition: width 0.3s;
+        }
+        .nav-link:hover::after, .nav-link.active::after { width: calc(100% - 32px); }
+        .nav-link:hover { color: var(--terracotta) !important; }
+        .btn-nav-cta {
+            background: var(--terracotta);
+            color: white !important;
+            border-radius: 4px;
+            padding: 8px 20px !important;
+            font-weight: 600;
+        }
+        .btn-nav-cta:hover { background: var(--espresso); }
+        .btn-nav-cta::after { display: none; }
+
+        /* ─── HERO ─── */
+        .hero {
+            min-height: 100vh;
+            background: var(--espresso);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute; inset: 0;
+            background:
+                radial-gradient(ellipse 80% 60% at 20% 50%, rgba(196,98,45,0.35) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 80% at 80% 80%, rgba(201,168,76,0.15) 0%, transparent 50%),
+                radial-gradient(ellipse 40% 40% at 60% 20%, rgba(122,158,126,0.1) 0%, transparent 50%);
+        }
+        .hero-grid {
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .hero-content { position: relative; z-index: 2; padding-top: 100px; }
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(196,98,45,0.2);
+            border: 1px solid rgba(196,98,45,0.4);
+            border-radius: 50px;
+            padding: 6px 16px;
+            margin-bottom: 28px;
+        }
+        .hero-eyebrow span {
+            color: var(--terracotta-light);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .hero-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+        @@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 7vw, 6rem);
+            font-weight: 900;
+            color: var(--cream);
+            line-height: 1.05;
+            margin-bottom: 12px;
+        }
+        .hero-title .accent { color: var(--terracotta-light); }
+        .hero-title .gold { color: var(--gold-light); }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: rgba(248,243,237,0.65);
+            max-width: 520px;
+            line-height: 1.7;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+        .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+        .btn-primary-cta {
+            background: var(--terracotta);
+            color: white;
+            border: none;
+            padding: 16px 36px;
+            font-size: 1rem;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-primary-cta:hover {
+            background: var(--gold);
+            color: var(--espresso);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(196,98,45,0.4);
+        }
+        .btn-secondary-cta {
+            background: transparent;
+            color: var(--cream);
+            border: 1px solid rgba(248,243,237,0.3);
+            padding: 16px 36px;
+            font-size: 1rem;
+            font-weight: 500;
+            font-family: 'Tajawal', sans-serif;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-secondary-cta:hover {
+            background: rgba(248,243,237,0.1);
+            border-color: var(--terracotta-light);
+            color: var(--terracotta-light);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        .stat-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            line-height: 1;
+        }
+        .stat-label { font-size: 0.8rem; color: rgba(248,243,237,0.5); margin-top: 4px; font-weight: 300; }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-circle {
+            width: 420px; height: 420px;
+            border-radius: 50%;
+            border: 1px solid rgba(196,98,45,0.3);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-circle::before {
+            content: '';
+            position: absolute;
+            inset: 20px;
+            border-radius: 50%;
+            border: 1px solid rgba(201,168,76,0.2);
+        }
+        .hero-img-wrap {
+            width: 300px; height: 300px;
+            border-radius: 50%;
+            overflow: hidden;
+            background: rgba(196,98,45,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .hero-float-tag {
+            position: absolute;
+            background: var(--cream);
+            border-radius: 12px;
+            padding: 12px 18px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+        .hero-float-tag .icon { font-size: 1.4rem; }
+        .hero-float-tag .tag-text { font-size: 0.8rem; font-weight: 700; color: var(--espresso); line-height: 1.2; }
+        .hero-float-tag .tag-sub { font-size: 0.7rem; color: var(--muted); font-weight: 400; }
+        .float-1 { bottom: 60px; right: -20px; animation: floatY 4s ease-in-out infinite; }
+        .float-2 { top: 80px; left: -30px; animation: floatY 4s ease-in-out infinite 2s; }
+        @@keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+
+        /* ─── SECTION SHARED ─── */
+        section { padding: 100px 0; }
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--terracotta);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .section-tag::before {
+            content: '';
+            width: 24px; height: 2px;
+            background: var(--terracotta);
+            border-radius: 2px;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            color: var(--espresso);
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+        .section-body { font-size: 1rem; color: var(--muted); line-height: 1.8; max-width: 540px; }
+
+        /* ─── STORES ─── */
+        .stores-section { background: var(--cream); }
+        .search-wrap {
+            position: relative;
+            max-width: 480px;
+            margin: 0 auto 60px;
+        }
+        .search-wrap input {
+            width: 100%;
+            background: white;
+            border: 1.5px solid rgba(196,98,45,0.2);
+            border-radius: 50px;
+            padding: 14px 24px 14px 50px;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            color: var(--charcoal);
+            transition: border-color 0.3s, box-shadow 0.3s;
+            text-align: right;
+        }
+        .search-wrap input:focus {
+            outline: none;
+            border-color: var(--terracotta);
+            box-shadow: 0 0 0 4px rgba(196,98,45,0.1);
+        }
+        .search-wrap .search-icon {
+            position: absolute;
+            left: 18px; top: 50%;
+            transform: translateY(-50%);
+            color: var(--muted);
+        }
+
+        .store-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            border: 1px solid rgba(196,98,45,0.08);
+            height: 100%;
+        }
+        .store-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 60px rgba(44,24,16,0.15);
+            border-color: rgba(196,98,45,0.3);
+        }
+        .store-card-img {
+            height: 180px;
+            background: linear-gradient(135deg, var(--espresso), var(--terracotta));
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .store-card-img .store-icon {
+            font-size: 4rem;
+            opacity: 0.3;
+        }
+        .store-card-img .store-badge {
+            position: absolute;
+            top: 14px; right: 14px;
+            background: var(--gold);
+            color: var(--espresso);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 50px;
+        }
+        .store-card-body { padding: 22px; }
+        .store-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--espresso);
+            margin-bottom: 12px;
+        }
+        .store-info { font-size: 0.85rem; color: var(--muted); line-height: 2; }
+        .store-info i { color: var(--terracotta); margin-left: 6px; width: 14px; }
+        .store-card-footer {
+            padding: 0 22px 22px;
+        }
+        .btn-store {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--espresso);
+            color: white;
+            padding: 10px 22px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            font-family: 'Tajawal', sans-serif;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .btn-store:hover { background: var(--terracotta); color: white; }
+
+        /* ─── WHY US ─── */
+        .why-section { background: var(--espresso); position: relative; overflow: hidden; }
+        .why-section::before {
+            content: '';
+            position: absolute; inset: 0;
+            background: radial-gradient(ellipse 70% 70% at 80% 50%, rgba(196,98,45,0.2) 0%, transparent 60%);
+        }
+        .why-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 36px 28px;
+            height: 100%;
+            transition: all 0.3s;
+        }
+        .why-card:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: rgba(196,98,45,0.4);
+            transform: translateY(-4px);
+        }
+        .why-icon {
+            width: 56px; height: 56px;
+            background: rgba(196,98,45,0.2);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            border: 1px solid rgba(196,98,45,0.3);
+        }
+        .why-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--cream);
+            margin-bottom: 10px;
+        }
+        .why-card p { font-size: 0.9rem; color: rgba(248,243,237,0.55); line-height: 1.7; }
+
+        /* ─── SERVICES ─── */
+        .services-section { background: var(--warm-white); }
+        .service-card {
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            height: 320px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 32px;
+            cursor: default;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute; inset: 0;
+            transition: opacity 0.4s;
+        }
+        .service-card-1 { background: linear-gradient(145deg, #3d1d0e, #c4622d); }
+        .service-card-2 { background: linear-gradient(145deg, #1c3a1e, #7a9e7e); }
+        .service-card-3 { background: linear-gradient(145deg, #2a2210, #c9a84c); }
+        .service-card:hover::before { opacity: 0.2; }
+        .service-card .bg-icon {
+            position: absolute;
+            top: 20px; left: 20px;
+            font-size: 5rem;
+            opacity: 0.08;
+            transition: all 0.4s;
+        }
+        .service-card:hover .bg-icon { opacity: 0.15; transform: scale(1.1) rotate(5deg); }
+        .service-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: white;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        .service-card p { font-size: 0.88rem; color: rgba(255,255,255,0.7); line-height: 1.7; position: relative; }
+        .service-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(4px);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            padding: 4px 12px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+            border: 1px solid rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        /* ─── CTA BANNER ─── */
+        .cta-banner {
+            background: var(--terracotta);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-banner::before {
+            content: '';
+            position: absolute; inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .cta-banner h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            color: white;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .cta-banner p { color: rgba(255,255,255,0.8); font-size: 1.05rem; margin-bottom: 32px; }
+        .btn-white {
+            background: white;
+            color: var(--terracotta);
+            border: none;
+            padding: 14px 36px;
+            font-size: 1rem;
+            font-weight: 700;
+            font-family: 'Tajawal', sans-serif;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-white:hover { background: var(--espresso); color: white; transform: translateY(-2px); }
+
+        /* ─── FOOTER ─── */
+        footer {
+            background: #0f0a07;
+            padding: 60px 0 30px;
+            color: rgba(248,243,237,0.5);
+        }
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--cream);
+        }
+        .footer-tagline { font-size: 0.85rem; margin-top: 8px; margin-bottom: 24px; }
+        .footer-social a {
+            display: inline-flex;
+            width: 38px; height: 38px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 8px;
+            align-items: center; justify-content: center;
+            color: rgba(248,243,237,0.6);
+            margin-left: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .footer-social a:hover { background: var(--terracotta); color: white; }
+        .footer-divider {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            margin: 40px 0 24px;
+        }
+        .footer-copy { font-size: 0.8rem; }
+
+        /* ─── ANIMATIONS ─── */
+        .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.7s cubic-bezier(0.165, 0.84, 0.44, 1); }
+        .fade-up.visible { opacity: 1; transform: none; }
+
+        /* ─── RESPONSIVE ─── */
+        @@media (max-width: 768px) {
+            .hero-stats { gap: 24px; }
+            .hero-circle { width: 280px; height: 280px; }
+            .hero-img-wrap { width: 200px; height: 200px; }
+            section { padding: 70px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand-wrap" href="">
+                <img src="~/img/arosa.jpg" class="brand-logo" alt="SNASH" />
+                <div>
+                    <div class="brand-name">SNASH</div>
+                    <div class="brand-sub">أدوات المطبخ</div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
+                <span class="fas fa-bars" style="color:var(--espresso)"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"><a class="nav-link active" href="Index?userphone=@Model.user_Phone">الرئيسية</a></li>
+                    @if (Model.user_Phone != null)
+                    {
+                        <li class="nav-item"><a class="nav-link" href="~/Home/paylist?userphone=@Model.user_Phone">🛒 سلة المشتريات</a></li>
+                        <li class="nav-item"><a class="nav-link" href="~/Home/Index">خروج</a></li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link btn-nav-cta" href="~/Home/login">تسجيل دخول</a></li>
+                        <li class="nav-item" style="margin-right:8px"><a class="nav-link" href="~/Home/signup">انشاء حساب</a></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="hero-eyebrow">
+                            <div class="hero-dot"></div>
+                            <span>منصة أدوات المطبخ رقم 1 في مصر</span>
+                        </div>
+                        <h1 class="hero-title">
+                            اكتشف<br>
+                            <span class="accent">أفضل</span><br>
+                            <span class="gold">المتاجر</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            @if (Model.user_name != null)
+                            {
+                                <span>أهلاً @Model.user_name! </span>
+                            }
+                            تصفح مجموعة واسعة من متاجر أدوات المطبخ المتخصصة، واحصل على ما تحتاجه بسهولة وسرعة مع توصيل لباب بيتك.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#stores" class="btn-primary-cta">تصفح المتاجر ←</a>
+                            <a href="~/Home/login" class="btn-secondary-cta">ابدأ التسوق</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div>
+                                <div class="stat-num">@Model.storModels.Count+</div>
+                                <div class="stat-label">متجر موثوق</div>
+                            </div>
+                            <div>
+                                <div class="stat-num">5K+</div>
+                                <div class="stat-label">عميل سعيد</div>
+                            </div>
+                            <div>
+                                <div class="stat-num">24/7</div>
+                                <div class="stat-label">خدمة العملاء</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+                    <div class="hero-visual">
+                        <div class="hero-circle">
+                            <div class="hero-img-wrap">
+                                <img src="~/img/fur.gif" alt="Kitchen Tools" onerror="this.src=''; this.parentElement.innerHTML='🍳'" />
+                            </div>
+                        </div>
+                        <div class="hero-float-tag float-1">
+                            <span class="icon">🚚</span>
+                            <div>
+                                <div class="tag-text">توصيل سريع</div>
+                                <div class="tag-sub">لباب بيتك</div>
+                            </div>
+                        </div>
+                        <div class="hero-float-tag float-2">
+                            <span class="icon">✅</span>
+                            <div>
+                                <div class="tag-text">جودة مضمونة</div>
+                                <div class="tag-sub">100% أصلي</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ WHY US ══ -->
+    <section class="why-section">
+        <div class="container" style="position:relative;z-index:1">
+            <div class="text-center mb-5">
+                <div class="section-tag justify-content-center" style="color:var(--gold-light)">
+                    <span style="background:var(--gold)"></span>
+                    لماذا نحن
+                </div>
+                <h2 class="section-title" style="color:var(--cream)">لماذا يختار الجميع <span style="color:var(--terracotta-light)">SNASH</span>؟</h2>
+                <p class="section-body mx-auto" style="color:rgba(248,243,237,0.55); text-align:center">نحن نقدم أفضل تجربة تسوق لأدوات المطبخ في مصر مع ضمان الجودة والخدمة المتميزة</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 fade-up">
+                    <div class="why-card">
+                        <div class="why-icon">🏪</div>
+                        <h3>متاجر متنوعة</h3>
+                        <p>أكثر من عشرات المتاجر المتخصصة في أدوات المطبخ من مختلف المحافظات المصرية.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:0.1s">
+                    <div class="why-card">
+                        <div class="why-icon">💎</div>
+                        <h3>جودة عالية</h3>
+                        <p>جميع المنتجات أصلية وعالية الجودة، ومختارة بعناية من موردين موثوقين.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:0.2s">
+                    <div class="why-card">
+                        <div class="why-icon">💰</div>
+                        <h3>أسعار تنافسية</h3>
+                        <p>قارن الأسعار بين عدة متاجر واحصل على أفضل صفقة بدون مغادرة منزلك.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 fade-up" style="transition-delay:0.3s">
+                    <div class="why-card">
+                        <div class="why-icon">🛡️</div>
+                        <h3>دفع آمن</h3>
+                        <p>منصة مدفوعات آمنة بالكامل مع ضمان استرجاع المال في حال وجود أي مشكلة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ STORES ══ -->
+    <section class="stores-section" id="stores">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-tag" style="justify-content:center">المتاجر</div>
+                <h2 class="section-title">المتاجر المتاحة</h2>
+                <p class="section-body mx-auto" style="text-align:center">اختر المتجر المناسب لك وتصفح منتجاته بكل سهولة</p>
+            </div>
+            <div class="search-wrap">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="Search" placeholder="ابحث عن متجر..." dir="rtl" />
+            </div>
+            <div class="row g-4">
+                @foreach (var item in Model.storModels)
+                {
+                    <div class="col-md-6 col-lg-4 Search fade-up">
+                        <div class="store-card">
+                            <div class="store-card-img">
+                                <span class="store-icon">🍳</span>
+                                <span class="store-badge">موثوق</span>
+                            </div>
+                            <div class="store-card-body">
+                                <div class="store-name">@item.storeName</div>
+                                <div class="store-info">
+                                    <div><i class="fas fa-map-marker-alt"></i> @item.storeAdress</div>
+                                    <div><i class="fas fa-phone"></i> @item.storePhone</div>
+                                    <div><i class="fas fa-city"></i> @item.government</div>
+                                </div>
+                            </div>
+                            <div class="store-card-footer">
+                                <a href="~/Home/productStore?storename=@item.storeName&&userphone=@Model.user_Phone" class="btn-store">
+                                    عرض المنتجات <i class="fas fa-arrow-left"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ SERVICES ══ -->
+    <section class="services-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-tag" style="justify-content:center">خدماتنا</div>
+                <h2 class="section-title">نقدم لك الأفضل دائماً</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 fade-up">
+                    <div class="service-card service-card-1">
+                        <span class="bg-icon">🚚</span>
+                        <span class="service-tag">توصيل</span>
+                        <h3>اشترِ الآن والتوصيل لبيتك</h3>
+                        <p>خدمة توصيل سريعة وموثوقة لجميع أنحاء مصر. طلبك يصلك لباب بيتك بدءاً من 90 جنيه فقط.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-up" style="transition-delay:0.1s">
+                    <div class="service-card service-card-2">
+                        <span class="bg-icon">🤝</span>
+                        <span class="service-tag">دعم</span>
+                        <h3>نحن في خدمتك 24/7</h3>
+                        <p>فريق دعم عملاء متخصص على مدار الساعة لمساعدتك في أي استفسار أو مشكلة.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-up" style="transition-delay:0.2s">
+                    <div class="service-card service-card-3">
+                        <span class="bg-icon">🎁</span>
+                        <span class="service-tag">عروض</span>
+                        <h3>شحن مجاني عند 350 جنيه</h3>
+                        <p>اطلب بأكثر من 350 جنيه واحصل على شحن مجاني تماماً. وفّر أكثر مع كل طلب كبير.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ CTA BANNER ══ -->
+    <div class="cta-banner">
+        <div class="container text-center" style="position:relative;z-index:1">
+            <h2>جاهز تبدأ التسوق؟</h2>
+            <p>انضم لآلاف العملاء السعداء وتسوق بكل ثقة</p>
+            @if (Model.user_Phone == null)
+            {
+                <a href="~/Home/signup" class="btn-white">أنشئ حسابك مجاناً ←</a>
+            }
+            else
+            {
+                <a href="#stores" class="btn-white">تصفح المتاجر الآن ←</a>
+            }
+        </div>
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-brand">SNASH</div>
+                    <div class="footer-tagline">منصتك الأولى لأدوات المطبخ في مصر</div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">روابط سريعة</h6>
+                    <div style="line-height:2.2">
+                        <a href="#" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">الرئيسية</a>
+                        <a href="#stores" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">المتاجر</a>
+                        <a href="~/Home/login" style="color:rgba(248,243,237,0.5);text-decoration:none;display:block;transition:color 0.3s" onmouseover="this.style.color='var(--terracotta-light)'" onmouseout="this.style.color='rgba(248,243,237,0.5)'">تسجيل الدخول</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 style="color:var(--cream);font-weight:700;margin-bottom:16px">تواصل معنا</h6>
+                    <p style="font-size:0.85rem;line-height:1.9">
+                        <i class="fas fa-envelope" style="color:var(--terracotta);margin-left:6px"></i> info@snash.com<br>
+                        <i class="fas fa-phone" style="color:var(--terracotta);margin-left:6px"></i> 01000000000<br>
+                        <i class="fas fa-map-marker-alt" style="color:var(--terracotta);margin-left:6px"></i> مصر
+                    </p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copy text-center">
+                © 2024 SNASH - جميع الحقوق محفوظة | أدوات المطبخ
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Search functionality
+        $("#Search").keyup(function () {
+            var searchText = $(this).val().toLowerCase();
+            $(".Search").each(function () {
+                var text = $(this).text().toLowerCase();
+                $(this).toggle(text.includes(searchText));
+            });
+        });
+
+        // Scroll animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((e, i) => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Smooth scroll
+        document.querySelectorAll('a[href="#stores"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.getElementById('stores').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

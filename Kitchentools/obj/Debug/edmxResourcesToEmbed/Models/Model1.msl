@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="KitchenDatabaseModelStoreContainer" CdmEntityContainer="KitchenDatabaseEntities">
+    <EntitySetMapping Name="buying">
+      <EntityTypeMapping TypeName="KitchenDatabaseModel.buying">
+        <MappingFragment StoreEntitySet="buying">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="productid" ColumnName="productid" />
+          <ScalarProperty Name="date" ColumnName="date" />
+          <ScalarProperty Name="finishfatwra" ColumnName="finishfatwra" />
+          <ScalarProperty Name="patientquantity" ColumnName="patientquantity" />
+          <ScalarProperty Name="total" ColumnName="total" />
+          <ScalarProperty Name="pname" ColumnName="pname" />
+          <ScalarProperty Name="price" ColumnName="price" />
+          <ScalarProperty Name="hour" ColumnName="hour" />
+          <ScalarProperty Name="minte" ColumnName="minte" />
+          <ScalarProperty Name="userphone" ColumnName="userphone" />
+          <ScalarProperty Name="storename" ColumnName="storename" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Products">
+      <EntityTypeMapping TypeName="KitchenDatabaseModel.Products">
+        <MappingFragment StoreEntitySet="Products">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="image" ColumnName="image" />
+          <ScalarProperty Name="ProductPrice" ColumnName="ProductPrice" />
+          <ScalarProperty Name="storename" ColumnName="storename" />
+          <ScalarProperty Name="des" ColumnName="des" />
+          <ScalarProperty Name="quantity" ColumnName="quantity" />
+          <ScalarProperty Name="cat" ColumnName="cat" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="stors">
+      <EntityTypeMapping TypeName="KitchenDatabaseModel.stors">
+        <MappingFragment StoreEntitySet="stors">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="storeName" ColumnName="storeName" />
+          <ScalarProperty Name="city" ColumnName="city" />
+          <ScalarProperty Name="government" ColumnName="government" />
+          <ScalarProperty Name="storeAdress" ColumnName="storeAdress" />
+          <ScalarProperty Name="storePhone" ColumnName="storePhone" />
+          <ScalarProperty Name="ModerName" ColumnName="ModerName" />
+          <ScalarProperty Name="password" ColumnName="password" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="users">
+      <EntityTypeMapping TypeName="KitchenDatabaseModel.users">
+        <MappingFragment StoreEntitySet="users">
+          <ScalarProperty Name="user_Phone" ColumnName="user_Phone" />
+          <ScalarProperty Name="user_name" ColumnName="user_name" />
+          <ScalarProperty Name="user_city" ColumnName="user_city" />
+          <ScalarProperty Name="user_Password" ColumnName="user_Password" />
+          <ScalarProperty Name="adress" ColumnName="adress" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Table">
+      <EntityTypeMapping TypeName="KitchenDatabaseModel.Table">
+        <MappingFragment StoreEntitySet="Table">
+          <ScalarProperty Name="department" ColumnName="department" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

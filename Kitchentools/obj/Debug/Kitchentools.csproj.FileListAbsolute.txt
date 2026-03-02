@@ -1,0 +1,720 @@
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Kitchentools.dll.config
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Kitchentools.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Kitchentools.pdb
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csc.exe
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csc.exe.config
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csc.rsp
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csi.exe
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csi.exe.config
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\csi.rsp
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.AppContext.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Console.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Compression.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Claims.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.ValueTuple.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.exe
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.exe.config
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.rsp
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Antlr3.Runtime.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Newtonsoft.Json.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Helpers.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Mvc.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Optimization.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Razor.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\WebGrease.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Helpers.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Mvc.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Optimization.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.Razor.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Newtonsoft.Json.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Antlr3.Runtime.pdb
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.pdb
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\EntityFramework.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.dll
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\EntityFramework.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.xml
+C:\Users\PC\source\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Kitchentools.dll.config
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Kitchentools.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Kitchentools.pdb
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csc.exe
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csc.exe.config
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csc.rsp
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csi.exe
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csi.exe.config
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\csi.rsp
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.AppContext.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Console.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Compression.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Claims.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.ValueTuple.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.exe
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.exe.config
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\vbc.rsp
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Antlr3.Runtime.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\EntityFramework.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Newtonsoft.Json.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Helpers.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Mvc.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Optimization.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Razor.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\WebGrease.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\EntityFramework.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Helpers.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Mvc.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Optimization.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.Razor.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Newtonsoft.Json.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Antlr3.Runtime.pdb
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.dll
+D:\projects\مشاريع 2021\repos\Kitchentools\Kitchentools\obj\Debug\Kitchentools.pdb
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Kitchentools.dll.config
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Kitchentools.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Kitchentools.pdb
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csc.exe
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csc.exe.config
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csc.rsp
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csi.exe
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csi.exe.config
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\csi.rsp
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.AppContext.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Console.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.IO.Compression.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Claims.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.ValueTuple.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\vbc.exe
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\vbc.exe.config
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\vbc.rsp
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Antlr3.Runtime.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\EntityFramework.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Newtonsoft.Json.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Helpers.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Mvc.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Optimization.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Razor.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\WebGrease.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\EntityFramework.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Helpers.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Mvc.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Optimization.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.Razor.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Newtonsoft.Json.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Antlr3.Runtime.pdb
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\obj\Debug\Kitchentools.dll
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\obj\Debug\Kitchentools.pdb
+D:\New folder\sohilaprojects\مستلزمات العروسة\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+E:\Project\Kitchentools\Kitchentools\bin\Kitchentools.dll.config
+E:\Project\Kitchentools\Kitchentools\bin\Kitchentools.dll
+E:\Project\Kitchentools\Kitchentools\bin\Kitchentools.pdb
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csc.exe
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csc.exe.config
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csc.rsp
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csi.exe
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csi.exe.config
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\csi.rsp
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.AppContext.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Console.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.IO.Compression.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Claims.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.ValueTuple.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\vbc.exe
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\vbc.exe.config
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\vbc.rsp
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe
+E:\Project\Kitchentools\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+E:\Project\Kitchentools\Kitchentools\bin\Antlr3.Runtime.dll
+E:\Project\Kitchentools\Kitchentools\bin\EntityFramework.dll
+E:\Project\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.dll
+E:\Project\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Project\Kitchentools\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+E:\Project\Kitchentools\Kitchentools\bin\Newtonsoft.Json.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Helpers.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Mvc.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Optimization.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Razor.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.dll
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.dll
+E:\Project\Kitchentools\Kitchentools\bin\WebGrease.dll
+E:\Project\Kitchentools\Kitchentools\bin\EntityFramework.xml
+E:\Project\Kitchentools\Kitchentools\bin\EntityFramework.SqlServer.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Helpers.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Mvc.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Optimization.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.Razor.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+E:\Project\Kitchentools\Kitchentools\bin\System.Web.WebPages.Razor.xml
+E:\Project\Kitchentools\Kitchentools\bin\Newtonsoft.Json.xml
+E:\Project\Kitchentools\Kitchentools\bin\Antlr3.Runtime.pdb
+E:\Project\Kitchentools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Project\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+E:\Project\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+E:\Project\Kitchentools\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+E:\Project\Kitchentools\Kitchentools\obj\Debug\Kitchentools.dll
+E:\Project\Kitchentools\Kitchentools\obj\Debug\Kitchentools.pdb
+E:\Project\Kitchentools 1\Kitchentools\bin\Kitchentools.dll.config
+E:\Project\Kitchentools 1\Kitchentools\bin\Kitchentools.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\Kitchentools.pdb
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe.config
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csc.rsp
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe.config
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\csi.rsp
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.AppContext.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Console.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Compression.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Claims.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.ValueTuple.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe.config
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\vbc.rsp
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe
+E:\Project\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+E:\Project\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\EntityFramework.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Razor.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\WebGrease.dll
+E:\Project\Kitchentools 1\Kitchentools\bin\EntityFramework.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.Razor.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.xml
+E:\Project\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.pdb
+E:\Project\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Project\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+E:\Project\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+E:\Project\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+E:\Project\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.dll
+E:\Project\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.pdb
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Kitchentools.dll.config
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Kitchentools.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Kitchentools.pdb
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe.config
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csc.rsp
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe.config
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\csi.rsp
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.AppContext.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Console.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Compression.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Claims.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.ValueTuple.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe.config
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\vbc.rsp
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\EntityFramework.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Razor.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\WebGrease.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\EntityFramework.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.Razor.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.pdb
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.dll
+D:\New folder\Project24\sohila\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.pdb
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Kitchentools.dll.config
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Kitchentools.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Kitchentools.pdb
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe.config
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csc.rsp
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe.config
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\csi.rsp
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.AppContext.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Console.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Compression.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Claims.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.ValueTuple.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe.config
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\vbc.rsp
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\EntityFramework.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Razor.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\WebGrease.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\EntityFramework.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.Razor.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.pdb
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csprojAssemblyReference.cache
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CopyComplete
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.dll
+E:\project 2023-2024\العروسه\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Kitchentools.dll.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Kitchentools.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Kitchentools.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csc.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csc.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csi.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\csi.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.AppContext.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Console.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Compression.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Claims.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.ValueTuple.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\vbc.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\vbc.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\EntityFramework.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Razor.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\WebGrease.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\EntityFramework.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\EntityFramework.SqlServer.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Helpers.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Mvc.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Optimization.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.Razor.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\System.Web.WebPages.Razor.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Newtonsoft.Json.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Antlr3.Runtime.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.AssemblyReference.cache
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\obj\Debug\Kitchent.A46A3FD2.Up2Date
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools 1\Kitchentools\obj\Debug\Kitchentools.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Kitchentools.dll.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Kitchentools.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Kitchentools.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csc.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csc.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csc.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csi.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csi.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\csi.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.Managed.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.AppContext.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Collections.Immutable.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Console.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.IO.Compression.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.IO.FileSystem.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.IO.Pipes.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Reflection.Metadata.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.AccessControl.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Claims.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Security.Principal.Windows.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.ValueTuple.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Xml.XmlDocument.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Xml.XPath.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\vbc.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\vbc.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\vbc.rsp
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\VBCSCompiler.exe
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\roslyn\VBCSCompiler.exe.config
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Antlr3.Runtime.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\EntityFramework.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\EntityFramework.SqlServer.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Microsoft.Web.Infrastructure.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Newtonsoft.Json.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Helpers.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Mvc.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Optimization.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Razor.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.Deployment.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.Razor.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\WebGrease.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\EntityFramework.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\EntityFramework.SqlServer.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Helpers.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Mvc.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Optimization.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.Razor.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.Deployment.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\System.Web.WebPages.Razor.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Newtonsoft.Json.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Antlr3.Runtime.pdb
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\obj\Debug\Kitchentools.csproj.AssemblyReference.cache
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\obj\Debug\Kitchentools.csproj.CoreCompileInputs.cache
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\obj\Debug\Kitchent.A46A3FD2.Up2Date
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\obj\Debug\Kitchentools.dll
+D:\projects\C# projects\Core Projects\KitchenTools\Kitchentools\obj\Debug\Kitchentools.pdb

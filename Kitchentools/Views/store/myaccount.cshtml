@@ -1,0 +1,175 @@
+﻿@model Kitchentools.Models.stors
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+    <style>
+        .futitle {
+            padding: 80px 0px;
+            background: url('../../str.jpg') no-repeat center;
+            position: relative;
+        }
+
+            .futitle:before {
+                content: "";
+                background: rgba(0,0,0,0.5);
+                top: 0px;
+                left: 0px;
+                position: absolute;
+                width: 100%;
+                height: 100%;
+            }
+
+            .futitle h1 {
+                position: relative;
+                color: #ffffff;
+            }
+
+                .futitle h1 small {
+                    float: right;
+                    padding: 15px 0px;
+                    font-size: 14px;
+                }
+    </style>
+</head>
+<body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="~/img/arosa.jpg" width="80" height="80" /><br />
+                <h3 style="color:black">SNASH</h3>
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto" dir="rtl">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Home?storename=@Model.storeName"><h4>الرئيسية</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="myaccount?storename=@Model.storeName"><h4>بيانات المتجر</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="addproducts?storename=@Model.storeName"><h4>بيانات المنتجات</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="userorders?storename=@Model.storeName"><h4>طلبات الشراء</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="loginstore"><h4>خروج</h4></a>
+                    </li>
+
+                </ul>
+                </div>
+            </div>
+        </nav>
+                <!-- full Title -->
+                <div class="futitle">
+                    <div class="container">
+                        <h1 align="center" class="mt-4 mb-3">الشاشة الخاصة بمتجر:@Model.storeName</h1>
+
+                    </div>
+                </div>
+                <!-- Page Content -->
+                <div class="container">
+                    <div class="breadcrumb-main">
+                        <ol class="breadcrumb"></ol>
+                    </div>
+                    <!-- Content Row -->
+                    <div class="row">
+                        <!-- Map Column -->
+                        <!-- Contact Details Column -->
+
+                    </div>
+                    <!-- /.row -->
+                    <!-- Contact Form -->
+                    <!-- In order to set the email address and subject line for the contact form go to the bin/contact_me.php file. -->
+                    @using (Html.BeginForm("updateaccount", "store", FormMethod.Post, new { name = "sg", enctype = "multipart/form-data" }))
+                    {
+                        @Html.HiddenFor(x => x.Id)
+                        <form name="sentMessage" id="contactForm" novalidate dir="rtl">
+                            <div class="control-group form-group" dir="rtl">
+                                <div class="controls" dir="rtl">
+                                    <h4 align="right">أسم المتجر:</h4>
+                                    @Html.TextBoxFor(x => x.storeName, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+                                <div class="controls">
+                                    <h4 align="right">المدينة التابع لها:</h4>
+                                    @Html.TextBoxFor(x => x.city, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+                                <div class="controls">
+                                    <h4 align="right">المحافظة:</h4>
+                                    @Html.TextBoxFor(x => x.government, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+                                <div class="controls">
+                                    <h4 align="right">العنوان:</h4>
+                                    @Html.TextBoxFor(x => x.storeAdress, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+
+                                <div class="controls">
+                                    <h4 align="right">رقم الهاتف:</h4>
+                                    @Html.TextBoxFor(x => x.storePhone, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+                                <div class="controls">
+                                    <h4 align="right">اسم المدير:</h4>
+                                    @Html.TextBoxFor(x => x.ModerName, new { @class = "form-control" })
+                                    <p class="help-block"></p>
+                                </div>
+                            </div>
+                            <div class="control-group form-group">
+                                <div class="controls" dir="rtl">
+                                    <h4 align="right">كلمة المرور:</h4>
+                                    @Html.TextBoxFor(x => x.password, new { @class = "form-control" })
+                                </div>
+                            </div>
+
+                            <div id="success"></div>
+                            <!-- For success/fail messages -->
+                            <button type="submit" class="btn btn-primary" id="sendMessageButton">سجل البيانات</button>
+                        </form>
+                        <br />
+                    }
+                    <!-- /.row -->
+                </div>
+                <footer class="footer">
+
+                    <div class="container">
+                        <div class="footer-logo">
+                            <a href="#"><img src="~/img/arosa.jpg" height="100" alt="" /></a>
+                        </div>
+                        <!--foote_bottom_ul_amrc ends here-->
+
+                        <ul class="social_footer_ul">
+                            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                        <!--social_footer_ul ends here-->
+                    </div>
+                </footer>
+                <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+                <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+﻿@model Kitchentools.Models.users
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="~/house.jpg" width="80" height="80" />
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Index?userphone=user_Phone">الرئيسية</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="~/Home/paylist?userphone=@Model.user_Phone">سلة المشتريات</a>
+                    </li>
+
+
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="login">تسجيل دخول</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup">انشاء حساب</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- full Title -->
+    <div class="full-title">
+        <div class="container">
+            <!-- Page Heading/Breadcrumbs -->
+            <h1 align="center" class="mt-4 mb-3">
+                <b>انشىء حساب</b>
+            </h1>
+        </div>
+    </div>
+    <!-- Page Content -->
+    <div class="container">
+        <div class="breadcrumb-main">
+            <ol class="breadcrumb"></ol>
+        </div>
+        <!-- Content Row -->
+        <div class="row">
+            <!-- Map Column -->
+            <!-- Contact Details Column -->
+
+        </div>
+        <!-- /.row -->
+        <!-- Contact Form -->
+        <!-- In order to set the email address and subject line for the contact form go to the bin/contact_me.php file. -->
+        <div class="row" dir="rtl">
+            <div class="col-lg-8 mb-4 contact-left" dir="rtl">
+                <h3 align="right">أدخل البيانات المطلوبة</h3>
+                @using (Html.BeginForm("signup", "Home", FormMethod.Post, new { name = "sg", enctype = "multipart/form-data" }))
+                {
+                    <div class="form-group">
+                        <p style="color:red">@ViewBag.error</p>
+                    </div>
+                    <form name="sentMessage" id="contactForm" novalidate>
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">الاسم:</h4>
+                                <input type="text" class="form-control" name="user_name" required data-validation-required-message="Please enter your name.">
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">العنوان:</h4>
+                                <input type="text" class="form-control" name="adress" required data-validation-required-message="Please enter your name.">
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">رقم الهاتف:</h4>
+                                <input type="tel" class="form-control" name="user_Phone" required data-validation-required-message="Please enter your name.">
+                                <p class="help-block"></p>
+                            </div>
+                        </div>
+
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">المدينة:</h4>
+                                <input type="text" class="form-control" name="user_city" required data-validation-required-message="Please enter your phone number.">
+                            </div>
+                        </div>
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">كلمة المرور:</h4>
+                                <input type="password" class="form-control" name="user_Password" required data-validation-required-message="Please enter your phone number.">
+                            </div>
+                        </div>
+
+                        <div id="success"></div>
+                        <!-- For success/fail messages -->
+                        <button type="submit" class="btn btn-primary" id="sendMessageButton">سجل البيانات</button>
+                    </form>
+                }
+            </div>
+        </div>
+        <!-- /.row -->
+    </div>
+    <!-- /.container -->
+    <footer class="footer">
+
+        <div class="container">
+            <div class="footer-logo">
+                <img src="~/house.jpg" width="80" height="80" />
+            </div>
+            <!--foote_bottom_ul_amrc ends here-->
+            <p class="copyright text-center">
+                All Rights Reserved. &copy; 2018 <a href="#">N & LW Lawn Care</a> Design By :
+                <a href="https://html.design/">html design</a>
+            </p>
+            <ul class="social_footer_ul">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <!--social_footer_ul ends here-->
+        </div>
+    </footer>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

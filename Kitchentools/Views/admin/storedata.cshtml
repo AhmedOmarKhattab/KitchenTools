@@ -1,0 +1,158 @@
+﻿@model IEnumerable<Kitchentools.Models.stors>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="~/img/arosa.jpg" width="80" height="80" /><br />
+                <h3 style="color:black">SNASH</h3>
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto" dir="rtl">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Index"><h4>الرئيسية</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="storedata"><h4>بيانات المتاجر</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="adddepartment"><h4>اضافة صنف</h4></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br /><br /><br />
+                <div class="container">
+                    <div class="breadcrumb-main">
+                        <ol class="breadcrumb">
+                            <img src="~/img/adminkkkkk.PNG" height="200" width="1500" />
+                        </ol>
+                    </div>
+
+                    <br />
+                    <div class="container">
+                        <a href="store" class="btn btn-success">اضافة متجر</a>
+                    </div>
+                    <!-- Page Content -->
+                    <div class="container">
+                        <div class="breadcrumb-main">
+
+                        </div>
+                        <div class="faq-main">
+                            <div class="" id="accordion" role="tablist" aria-multiselectable="true">
+
+                                <div class="card accordion-single">
+
+                                    <table class="table">
+                                        <tr>
+                                            <th>
+                                                كود المتجر
+                                            </th>
+                                            <th>
+                                                اسم المتجر
+                                            </th>
+                                            <th>
+                                                المحافظة
+                                            </th>
+
+                                            <th>
+                                                العنوان
+                                            </th>
+
+
+                                            <th>
+                                                الهاتف
+                                            </th>
+                                            <th>
+                                                كلمة المرور
+                                            </th>
+                                            <th></th>
+                                        </tr>
+
+                                        @foreach (var item in Model)
+                                        {
+                                            <tr>
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.Id)
+                                                </td>
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.storeName)
+                                                </td>
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.government)
+                                                </td>
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.storeAdress)
+                                                </td>
+
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.storePhone)
+                                                </td>
+
+
+                                                <td>
+                                                    @Html.DisplayFor(modelItem => item.password)
+                                                </td>
+
+                                                <td>
+                                                    @Html.ActionLink("تعديل", "store", new { id = item.Id }) |
+                                                    @Html.ActionLink("حذف", "Deletestore", new { id = item.Id })
+                                                </td>
+                                            </tr>
+                                        }
+
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.container -->
+                    <!--footer starts from here-->
+                    <footer class="footer">
+
+                        <div class="container">
+                            <div class="footer-logo">
+                                <a href="#"><img src="images/footer-logo.png" alt="" /></a>
+                            </div>
+                            <!--foote_bottom_ul_amrc ends here-->
+                           
+                            <ul class="social_footer_ul">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            </ul>
+                            <!--social_footer_ul ends here-->
+                        </div>
+                    </footer>
+                    <!-- Bootstrap core JavaScript -->
+                    <script src="vendor/jquery/jquery.min.js"></script>
+                    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

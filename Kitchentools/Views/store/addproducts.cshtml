@@ -1,0 +1,212 @@
+﻿@model Kitchentools.Models.Products
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>N & LW Lawn Care - Landscaping Bootstrap4 HTML5 Responsive Template </title>
+    <!-- Bootstrap core CSS -->
+    <link href="~/Content/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fontawesome CSS -->
+    <link href="~/Content/css/all.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="~/Content/css/style.css" rel="stylesheet">
+    <style>
+        .futitle {
+            padding: 80px 0px;
+            position: relative;
+            background: url('../../str.jpg') no-repeat center;
+        }
+
+            .futitle:before {
+                content: "";
+                background: rgba(0,0,0,0.5);
+                top: 0px;
+                left: 0px;
+                position: absolute;
+                width: 100%;
+                height: 100%;
+            }
+
+            .futitle h1 {
+                position: relative;
+                color: #ffffff;
+            }
+
+                .futitle h1 small {
+                    float: right;
+                    padding: 15px 0px;
+                    font-size: 14px;
+                }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-light top-nav fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="~/img/arosa.jpg" width="80" height="80" /><br />
+                <h3 style="color:black">SNASH</h3>
+            </a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fas fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto" dir="rtl">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Home?storename=@Model.storename"><h4>الرئيسية</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="myaccount?storename=@Model.storename"><h4>بيانات المتجر</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="addproducts?storename=@Model.storename"><h4>بيانات المنتجات</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="userorders?storename=@Model.storename"><h4>طلبات الشراء</h4></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="loginstore"><h4>خروج</h4></a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- full Title -->
+    <div class="futitle">
+        <div class="container">
+            <h1 align="center" class="mt-4 mb-3">الشاشة الخاصة بمتجر:@Model.storename</h1>
+
+        </div>
+    </div>
+    <!-- Page Content -->
+    <div class="container">
+        <div class="breadcrumb-main">
+            <ol class="breadcrumb"></ol>
+        </div>
+        <!-- Content Row -->
+        <div class="row">
+            <!-- Map Column -->
+            <!-- Contact Details Column -->
+
+        </div>
+        <!-- /.row -->
+        <!-- Contact Form -->
+        <!-- In order to set the email address and subject line for the contact form go to the bin/contact_me.php file. -->
+        @using (Html.BeginForm("addproducts", "store", FormMethod.Post, new { name = "sg", enctype = "multipart/form-data" }))
+        {
+            @Html.HiddenFor(x => x.storename)
+            <div class="row" dir="rtl">
+                <div class="col-lg-8 mb-4 contact-left" dir="rtl">
+                    <h2 align="right"></h2><br />
+                    <h3 align="right">
+                        <b>أضف بيانات المنتج</b>
+                    </h3>
+                    @Html.HiddenFor(x => x.Id)
+                    <form name="sentMessage" id="contactForm" novalidate>
+                        <div class="control-group form-group">
+                            <div class="controls">
+                                <h4 align="right">أسم المنتج:</h4>
+                                @Html.TextBoxFor(x => x.ProductName, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                @if (Model.ProductName != null)
+                                {
+                                    <p align="right" style="font-size:large">ارفع الصورة:</p>
+                                    <div class="input-group">
+
+                                        @Html.TextBoxFor(x => x.image, new { @class = "form-control" })
+                                        <img src="@Url.Content(Model.image)" width="100" height="100" alt="Product Image">
+
+                                    </div>
+                                }
+                                else
+                                {
+                                    <p align="right" style="font-size:large">ارفع الصورة:</p>
+                                    <div class="input-group">
+
+                                        <input class="form-control" dir="ltr" type="file" name="imgfile" />
+                                    </div>
+                                }
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">سعر المنتج:</h4>
+                                @Html.TextBoxFor(x => x.ProductPrice, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">الكمية المتاحة:</h4>
+                                @Html.TextBoxFor(x => x.quantity, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+
+                            <div class="controls">
+                                <h4 align="right">وصف المنتج:</h4>
+                                @Html.TextBoxFor(x => x.des, new { @class = "form-control" })
+                                <p class="help-block"></p>
+                            </div>
+                            <div class="controls">
+                                <h4 align="right">الصنف:</h4>
+                                @if (Model != null)
+                                {
+                                    @*<select name="cat" class="form-control" required>
+                <option value="مفروشات">مفروشات</option>
+                <option value="ادوات مطبخ">ادوات مطبخ</option>
+                <option value="اجهزة كهربائية">اجهزة كهربائية</option>
+                <option value="اكسسوارات">اكسسوارات</option>
+
+
+            </select>*@
+                                    @Html.DropDownListFor(m => m.cat, new SelectList(Model.productcollection, "department", "department", "select"), new { @class = "form-control", dir = "rtl" })
+
+                                }
+                                else
+                                {
+                                    @Html.DropDownListFor(m => m.cat, new SelectList(Model.productcollection, "department", "department", "select"), new { @class = "form-control", dir = "rtl" })
+                                }
+
+                            </div>
+                        </div>
+
+
+                        <div id="success"></div>
+                        <!-- For success/fail messages -->
+                        <button type="submit" class="btn btn-primary" id="sendMessageButton">سجل البيانات</button>
+                    </form>
+
+                </div>
+            </div>
+        }
+        <!-- /.row -->
+    </div>
+    <footer class="footer">
+
+        <div class="container">
+            <div class="footer-logo">
+                <a href="#"><img src="~/img/arosa.jpg" height="100" alt="" /></a>
+            </div>
+            <!--foote_bottom_ul_amrc ends here-->
+
+            <ul class="social_footer_ul">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+            <!--social_footer_ul ends here-->
+        </div>
+    </footer>
+    <script src="~/Content/vendor/jquery/jquery.min.js"></script>
+    <script src="~/Content/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

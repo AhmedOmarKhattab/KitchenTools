@@ -1,0 +1,96 @@
+﻿@model Kitchentools.Models.stors
+@{
+    Layout = null;
+}
+
+
+<head>
+    <title>Login V6</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--===============================================================================================-->
+    <link rel="icon" type="image/png" href="~/contentlogin/images/icons/favicon.ico" />
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/bootstrap/css/bootstrap.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/fonts/iconic/css/material-design-iconic-font.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/animate/animate.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/css-hamburgers/hamburgers.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/animsition/css/animsition.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/select2/select2.min.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/vendor/daterangepicker/daterangepicker.css">
+    <!--===============================================================================================-->
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/css/util.css">
+    <link rel="stylesheet" type="text/css" href="~/contentlogin/css/main.css">
+    <!--===============================================================================================-->
+</head>
+
+
+@using (Html.BeginForm("loginstore",
+               "store",
+               FormMethod.Post,
+               new { enctype = "multipart/form-data" }))
+{
+    <div class="limiter">
+        <div class="container-login100">
+            <div class="wrap-login100 p-t-85 p-b-20">
+                <form class="login100-form validate-form">
+                    <div class="form-group">
+                        <p style="color:red">@ViewBag.error</p>
+                    </div>
+                    <span class="login100-form-title p-b-70">
+                        Welcome Store
+                    </span>
+                    <div class="wrap-input100 validate-input m-t-85 m-b-35" data-validate="Enter username">
+                        <input class="input100" type="text" name="Id" required>
+                        <span class="focus-input100" data-placeholder="Store Code" ></span>
+                    </div>
+                    <div class="wrap-input100 validate-input m-t-85 m-b-35" data-validate="Enter username">
+                        <input class="input100" type="password" name="password" required>
+                        <span class="focus-input100" data-placeholder="password"></span>
+                    </div>
+
+
+                    <div class="form-group">
+                        <input type="submit" value="Login" class="btn btn-success btn-block" />
+
+                    </div>
+
+
+
+
+
+                  
+                </form>
+            </div>
+        </div>
+    </div>
+
+}
+
+
+<script src="~/contentlogin/vendor/jquery/jquery-3.2.1.min.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/vendor/animsition/js/animsition.min.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/vendor/bootstrap/js/popper.js"></script>
+<script src="~/contentlogin/vendor/bootstrap/js/bootstrap.min.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/vendor/select2/select2.min.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/vendor/daterangepicker/moment.min.js"></script>
+<script src="~/contentlogin/vendor/daterangepicker/daterangepicker.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/vendor/countdowntime/countdowntime.js"></script>
+<!--===============================================================================================-->
+<script src="~/contentlogin/js/main.js"></script>
+
+</body>
+</html>

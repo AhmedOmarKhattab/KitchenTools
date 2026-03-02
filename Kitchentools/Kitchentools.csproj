@@ -1,0 +1,517 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{155C86CC-D1E8-4289-A0F1-02BE9165145A}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Kitchentools</RootNamespace>
+    <AssemblyName>Kitchentools</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.4\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.4.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.4\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.4\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.4\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.4\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.4\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\adminController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\storeController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\buying.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\departmentList.cs" />
+    <Compile Include="Models\Model1.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Model1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\orderModel.cs" />
+    <Compile Include="Models\Products.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\productsStors.cs" />
+    <Compile Include="Models\productsviewmodel.cs" />
+    <Compile Include="Models\storModel.cs" />
+    <Compile Include="Models\stors.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Table.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\UserOrderModel.cs" />
+    <Compile Include="Models\users.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\userstorModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ad.jpg" />
+    <Content Include="ad.png" />
+    <Content Include="App_Data\KitchenDatabase.mdf" />
+    <Content Include="App_Data\KitchenDatabase_log.ldf">
+      <DependentUpon>KitchenDatabase.mdf</DependentUpon>
+    </Content>
+    <Content Include="b1.jpg" />
+    <Content Include="b2.jpg" />
+    <Content Include="contentlogin\css\main.css" />
+    <Content Include="contentlogin\css\util.css" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\css\font-awesome.css" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\css\font-awesome.min.css" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.svg" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\HELP-US-OUT.txt" />
+    <Content Include="contentlogin\fonts\iconic\css\material-design-iconic-font.css" />
+    <Content Include="contentlogin\fonts\iconic\css\material-design-iconic-font.min.css" />
+    <Content Include="contentlogin\fonts\iconic\fonts\Material-Design-Iconic-Font.svg" />
+    <Content Include="contentlogin\images\avatar-01.jpg" />
+    <Content Include="contentlogin\images\icons\favicon.ico" />
+    <Content Include="contentlogin\index.html" />
+    <Content Include="contentlogin\js\main.js" />
+    <Content Include="contentlogin\vendor\animate\animate.css" />
+    <Content Include="contentlogin\vendor\animsition\css\animsition.css" />
+    <Content Include="contentlogin\vendor\animsition\css\animsition.min.css" />
+    <Content Include="contentlogin\vendor\animsition\js\animsition.js" />
+    <Content Include="contentlogin\vendor\animsition\js\animsition.min.js" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="contentlogin\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="contentlogin\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="contentlogin\vendor\bootstrap\js\popper.js" />
+    <Content Include="contentlogin\vendor\bootstrap\js\popper.min.js" />
+    <Content Include="contentlogin\vendor\bootstrap\js\tooltip.js" />
+    <Content Include="contentlogin\vendor\countdowntime\countdowntime.js" />
+    <Content Include="contentlogin\vendor\css-hamburgers\hamburgers.css" />
+    <Content Include="contentlogin\vendor\css-hamburgers\hamburgers.min.css" />
+    <Content Include="contentlogin\vendor\daterangepicker\daterangepicker.css" />
+    <Content Include="contentlogin\vendor\daterangepicker\daterangepicker.js" />
+    <Content Include="contentlogin\vendor\daterangepicker\moment.js" />
+    <Content Include="contentlogin\vendor\daterangepicker\moment.min.js" />
+    <Content Include="contentlogin\vendor\jquery\jquery-3.2.1.min.js" />
+    <Content Include="contentlogin\vendor\perfect-scrollbar\perfect-scrollbar.css" />
+    <Content Include="contentlogin\vendor\perfect-scrollbar\perfect-scrollbar.min.js" />
+    <Content Include="contentlogin\vendor\select2\select2.css" />
+    <Content Include="contentlogin\vendor\select2\select2.js" />
+    <Content Include="contentlogin\vendor\select2\select2.min.css" />
+    <Content Include="contentlogin\vendor\select2\select2.min.js" />
+    <Content Include="Content\about.html" />
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\contact.html" />
+    <Content Include="Content\css\all.css" />
+    <Content Include="Content\css\style.css" />
+    <Content Include="Content\faq.html" />
+    <Content Include="Content\images\404.png" />
+    <Content Include="Content\images\about-img.jpg" />
+    <Content Include="Content\images\all-title-bg.jpg" />
+    <Content Include="Content\images\blog-img-01.jpg" />
+    <Content Include="Content\images\blog-img-02.jpg" />
+    <Content Include="Content\images\blog-img-03.jpg" />
+    <Content Include="Content\images\blog-img-04.jpg" />
+    <Content Include="Content\images\blog-item-01.jpg" />
+    <Content Include="Content\images\footer-logo.png" />
+    <Content Include="Content\images\logo.png" />
+    <Content Include="Content\images\logo_01.png" />
+    <Content Include="Content\images\logo_02.png" />
+    <Content Include="Content\images\logo_03.png" />
+    <Content Include="Content\images\logo_04.png" />
+    <Content Include="Content\images\logo_05.png" />
+    <Content Include="Content\images\logo_06.png" />
+    <Content Include="Content\images\portfolio-big-01.jpg" />
+    <Content Include="Content\images\portfolio-big-02.jpg" />
+    <Content Include="Content\images\portfolio-big-03.jpg" />
+    <Content Include="Content\images\portfolio-big-04.jpg" />
+    <Content Include="Content\images\portfolio-big-05.jpg" />
+    <Content Include="Content\images\portfolio-big-Item.jpg" />
+    <Content Include="Content\images\portfolio-img-01.jpg" />
+    <Content Include="Content\images\portfolio-img-02.jpg" />
+    <Content Include="Content\images\portfolio-img-03.jpg" />
+    <Content Include="Content\images\portfolio-img-04.jpg" />
+    <Content Include="Content\images\portfolio-img-05.jpg" />
+    <Content Include="Content\images\post-img-01.jpg" />
+    <Content Include="Content\images\post-img-02.jpg" />
+    <Content Include="Content\images\post-img-03.jpg" />
+    <Content Include="Content\images\related-pro-01.jpg" />
+    <Content Include="Content\images\related-pro-02.jpg" />
+    <Content Include="Content\images\related-pro-03.jpg" />
+    <Content Include="Content\images\related-pro-04.jpg" />
+    <Content Include="Content\images\services-big.jpg" />
+    <Content Include="Content\images\services-img-01.jpg" />
+    <Content Include="Content\images\services-img-02.jpg" />
+    <Content Include="Content\images\services-img-03.jpg" />
+    <Content Include="Content\images\slider-01.jpg" />
+    <Content Include="Content\images\slider-02.jpg" />
+    <Content Include="Content\images\slider-03.jpg" />
+    <Content Include="Content\images\team_01.jpg" />
+    <Content Include="Content\images\team_02.jpg" />
+    <Content Include="Content\images\team_03.jpg" />
+    <Content Include="Content\images\testi_01.png" />
+    <Content Include="Content\images\testi_02.png" />
+    <Content Include="Content\images\testi_03.png" />
+    <Content Include="Content\index.html" />
+    <Content Include="Content\js\contact_me.js" />
+    <Content Include="Content\js\jqBootstrapValidation.js" />
+    <Content Include="Content\mail\contact_me.php" />
+    <Content Include="Content\portfolio-item.html" />
+    <Content Include="Content\pricing.html" />
+    <Content Include="Content\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="Content\vendor\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="Content\vendor\jquery\jquery.min.js" />
+    <Content Include="Content\webfonts\fa-brands-400.svg" />
+    <Content Include="Content\webfonts\fa-regular-400.svg" />
+    <Content Include="Content\webfonts\fa-solid-900.svg" />
+    <Content Include="favicon.ico" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="house.jpg" />
+    <Content Include="img\adminkkkkk.png" />
+    <Content Include="img\arosa.jpg" />
+    <Content Include="img\fur.gif" />
+    <Content Include="img\login.jpg" />
+    <Content Include="img\loginn.PNG" />
+    <Content Include="img\machine.jpg" />
+    <Content Include="img\reg.jpg" />
+    <Content Include="img\uuuuuu.gif" />
+    <Content Include="Models\Model1.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Models\Model1.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.cs</LastGenOutput>
+    </Content>
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="str.jpg" />
+    <Content Include="webfonts\fa-brands-400.svg" />
+    <Content Include="webfonts\fa-regular-400.svg" />
+    <Content Include="webfonts\fa-solid-900.svg" />
+    <Content Include="Content\webfonts\fa-brands-400.eot" />
+    <Content Include="Content\webfonts\fa-brands-400.ttf" />
+    <Content Include="Content\webfonts\fa-brands-400.woff" />
+    <Content Include="Content\webfonts\fa-brands-400.woff2" />
+    <Content Include="Content\webfonts\fa-regular-400.eot" />
+    <Content Include="Content\webfonts\fa-regular-400.ttf" />
+    <Content Include="Content\webfonts\fa-regular-400.woff" />
+    <Content Include="Content\webfonts\fa-regular-400.woff2" />
+    <Content Include="Content\webfonts\fa-solid-900.eot" />
+    <Content Include="Content\webfonts\fa-solid-900.ttf" />
+    <Content Include="Content\webfonts\fa-solid-900.woff" />
+    <Content Include="Content\webfonts\fa-solid-900.woff2" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.eot" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.ttf" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff2" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\fonts\FontAwesome.otf" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\animated.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\bordered-pulled.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\core.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\fixed-width.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\font-awesome.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\icons.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\larger.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\list.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\mixins.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\path.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\rotated-flipped.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\screen-reader.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\stacked.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\less\variables.less" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\font-awesome.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_animated.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_bordered-pulled.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_core.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_fixed-width.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_icons.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_larger.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_list.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_mixins.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_path.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_rotated-flipped.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_screen-reader.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_stacked.scss" />
+    <Content Include="contentlogin\fonts\font-awesome-4.7.0\scss\_variables.scss" />
+    <Content Include="contentlogin\fonts\iconic\fonts\Material-Design-Iconic-Font.eot" />
+    <Content Include="contentlogin\fonts\iconic\fonts\Material-Design-Iconic-Font.ttf" />
+    <Content Include="contentlogin\fonts\iconic\fonts\Material-Design-Iconic-Font.woff" />
+    <Content Include="contentlogin\fonts\iconic\fonts\Material-Design-Iconic-Font.woff2" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Black.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Bold.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Italic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Light.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Medium.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Regular.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-Thin.ttf" />
+    <Content Include="contentlogin\fonts\poppins\Poppins-ThinItalic.ttf" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="contentlogin\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <EntityDeploy Include="Models\Model1.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Model1.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <Content Include="Models\Model1.edmx.diagram">
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Content>
+    <None Include="Scripts\jquery-3.3.1.intellisense.js" />
+    <Content Include="Scripts\jquery-3.3.1.js" />
+    <Content Include="Scripts\jquery-3.3.1.min.js" />
+    <Content Include="Scripts\jquery-3.3.1.slim.js" />
+    <Content Include="Scripts\jquery-3.3.1.slim.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="webfonts\fa-brands-400.eot" />
+    <Content Include="webfonts\fa-brands-400.ttf" />
+    <Content Include="webfonts\fa-brands-400.woff" />
+    <Content Include="webfonts\fa-brands-400.woff2" />
+    <Content Include="webfonts\fa-regular-400.eot" />
+    <Content Include="webfonts\fa-regular-400.ttf" />
+    <Content Include="webfonts\fa-regular-400.woff" />
+    <Content Include="webfonts\fa-regular-400.woff2" />
+    <Content Include="webfonts\fa-solid-900.eot" />
+    <Content Include="webfonts\fa-solid-900.ttf" />
+    <Content Include="webfonts\fa-solid-900.woff" />
+    <Content Include="webfonts\fa-solid-900.woff2" />
+    <Content Include="Views\Home\login.cshtml" />
+    <Content Include="Views\admin\Index.cshtml" />
+    <Content Include="Views\admin\storedata.cshtml" />
+    <Content Include="Views\admin\store.cshtml" />
+    <Content Include="Views\store\loginstore.cshtml" />
+    <Content Include="Views\store\Home.cshtml" />
+    <Content Include="Views\store\addproducts.cshtml" />
+    <Content Include="Views\store\myaccount.cshtml" />
+    <Content Include="Views\store\userorders.cshtml" />
+    <Content Include="Views\store\userorderdetails.cshtml" />
+    <Content Include="Views\Home\productStore.cshtml" />
+    <Content Include="Views\Home\buyproduct.cshtml" />
+    <Content Include="Views\Home\paylist.cshtml" />
+    <Content Include="Views\Home\nullbuying.cshtml" />
+    <Content Include="Views\Home\test.cshtml" />
+    <Content Include="Views\Home\signup.cshtml" />
+    <Content Include="Views\Home\allstors.cshtml" />
+    <Content Include="Views\Home\products.cshtml" />
+    <Content Include="Views\admin\adddepartment.cshtml" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="fonts\glyphicons-halflings-regular.woff2" />
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-theme.min.css.map" />
+    <Content Include="Content\bootstrap-theme.css.map" />
+    <None Include="packages.config" />
+    <Content Include="Scripts\jquery-3.3.1.slim.min.map" />
+    <Content Include="Scripts\jquery-3.3.1.min.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>65359</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:65359/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

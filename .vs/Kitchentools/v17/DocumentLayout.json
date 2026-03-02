@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|d:\\projects\\c# projects\\core projects\\kitchentools\\kitchentools\\views\\home\\paylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|solutionrelative:kitchentools\\views\\home\\paylist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|d:\\projects\\c# projects\\core projects\\kitchentools\\kitchentools\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|solutionrelative:kitchentools\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|d:\\projects\\c# projects\\core projects\\kitchentools\\kitchentools\\views\\home\\buyproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|solutionrelative:kitchentools\\views\\home\\buyproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|d:\\projects\\c# projects\\core projects\\kitchentools\\kitchentools\\views\\home\\nullbuying.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{155C86CC-D1E8-4289-A0F1-02BE9165145A}|Kitchentools\\Kitchentools.csproj|solutionrelative:kitchentools\\views\\home\\nullbuying.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmmm\\AppData\\Local\\Temp\\3asgfv5b..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmmm\\AppData\\Local\\Temp\\3asgfv5b..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmmm\\AppData\\Local\\Temp\\3asgfv5b..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Kitchentools\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Kitchentools\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAA0wFoBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T15:16:58.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "paylist.cshtml",
+              "DocumentMoniker": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\paylist.cshtml",
+              "RelativeDocumentMoniker": "Kitchentools\\Views\\Home\\paylist.cshtml",
+              "ToolTip": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\paylist.cshtml",
+              "RelativeToolTip": "Kitchentools\\Views\\Home\\paylist.cshtml",
+              "ViewState": "AgIAAN8BAAAAAAAAAAAtwOwBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-02T15:12:38.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "buyproduct.cshtml",
+              "DocumentMoniker": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\buyproduct.cshtml",
+              "RelativeDocumentMoniker": "Kitchentools\\Views\\Home\\buyproduct.cshtml",
+              "ToolTip": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\buyproduct.cshtml",
+              "RelativeToolTip": "Kitchentools\\Views\\Home\\buyproduct.cshtml",
+              "ViewState": "AgIAAOkBAAAAAAAAAAAtwPIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-02T15:10:54.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "nullbuying.cshtml",
+              "DocumentMoniker": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\nullbuying.cshtml",
+              "RelativeDocumentMoniker": "Kitchentools\\Views\\Home\\nullbuying.cshtml",
+              "ToolTip": "D:\\projects\\C# projects\\Core Projects\\KitchenTools\\Kitchentools\\Views\\Home\\nullbuying.cshtml",
+              "RelativeToolTip": "Kitchentools\\Views\\Home\\nullbuying.cshtml",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAwOsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-02T15:05:02.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\ahmmm\\AppData\\Local\\Temp\\3asgfv5b..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-02T12:21:27.348Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
